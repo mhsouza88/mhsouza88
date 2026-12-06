@@ -36,7 +36,7 @@
 
 <a name="about"></a>
 
-## About Me
+### About Me
 
 <p align="center">
   <img src="assets/character/about-portrait.webp" width="610" alt="Helena casts a glowing code sigil above an open grimoire.">
@@ -54,7 +54,7 @@ My background in International Relations informs how I think about users, langua
 
 <a name="skills"></a>
 
-## Skill Tree
+### Skill Tree
 
 <p align="center">
   <img src="assets/skills/skill-tree.webp" width="100%" alt="Illustrated skill tree branching from an open book into engineering disciplines.">
@@ -79,7 +79,7 @@ My background in International Relations informs how I think about users, langua
 
 <a name="quests"></a>
 
-## Quest Log
+### Quest Log
 
 <p align="center">
   <picture>
@@ -96,7 +96,7 @@ My background in International Relations informs how I think about users, langua
 
 <a name="certifications"></a>
 
-## Certifications
+### Certifications
 
 <p align="center">
   <img src="assets/seals/azure-fundamentals.png" width="92" alt="">
@@ -131,7 +131,7 @@ Illustrated seals for the credentials listed below.
 
 <a name="journey"></a>
 
-## My Journey
+### My Journey
 
 <p align="center">
   <img src="assets/ui/journey-map.webp" width="100%" alt="Illustrated journey map in English. The milestones are listed below.">
@@ -149,7 +149,7 @@ Illustrated seals for the credentials listed below.
 
 <a name="contact"></a>
 
-## Contact
+### Contact
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mhsouza88/"><img src="assets/ui/nav-linkedin.png" width="220" alt="Connect with Maria Helena Souza on LinkedIn"></a>
@@ -161,7 +161,7 @@ Illustrated seals for the credentials listed below.
 
 <a name="play"></a>
 
-## The Lost Commit
+### The Lost Commit
 
 A short browser mystery about a missing commit and a library that is forgetting its names.
 
