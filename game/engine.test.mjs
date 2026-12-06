@@ -49,3 +49,21 @@ test('both translations provide all scenes and actions', () => {
     }
   }
 });
+
+test('the hidden entry needs three clues and a deliberate return to the grimoire', () => {
+  const early = advance(start(), 'grimoire');
+  assert.equal(actions(early).includes('inspectIndex'), false);
+  const library = discover(start());
+  assert.equal(library.hiddenIndex, false);
+  assert.equal(advance(library, 'inspectIndex'), library);
+  const secondVisit = advance(library, 'grimoire');
+  assert.equal(actions(secondVisit).includes('inspectIndex'), true);
+  const warning = advance(secondVisit, 'inspectIndex');
+  assert.equal(warning.scene, 'sealedIndex');
+  assert.equal(advance(warning, 'library').scene, 'library');
+  const reveal = advance(warning, 'rebuildIndex');
+  assert.equal(reveal.scene, 'beyond');
+  const finalLine = advance(reveal, 'lastLine');
+  assert.equal(finalLine.scene, 'beyondLastLine');
+  assert.deepEqual(advance(finalLine, 'restart'), newGame());
+});

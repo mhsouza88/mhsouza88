@@ -8,7 +8,7 @@ export const translations = {
     rules: [
       'Choose where to investigate. Clues are saved in your investigation notes.',
       'Find all three clues to unlock the reconstruction puzzle. You can also restore the stable copy sooner.',
-      'Play at your own pace. Your choices lead to two different endings.',
+      'Play at your own pace. Your choices determine what the library remembers.',
     ],
     restart: 'Restart',
     music: 'Ambient music',
@@ -17,9 +17,11 @@ export const translations = {
     noNotes: 'The journal is empty. Search the library for clues.',
     wrongOrder: 'The branches do not line up. Start again and check the timestamps in your notes.',
     partial: count => `Clues recorded: ${count} of 3.`,
+    indexHint: 'At the foot of the page, a new entry has appeared where a line was blank.',
+    beyondAlt: 'Helena opens her grimoire as doors and bookshelves hang among stars inside the library.',
     clues: {
-      terminal: '00:02 · The tests passed on a temporary branch. They checked that the lamp stayed on. Nobody had written a test for the names.',
-      shelves: '23:58 · Archivist Mira left a warning before running the tests. The stable copy would keep the lights on, but erase the names on the library’s doors.',
+      terminal: '00:02 · The tests passed on a temporary branch. They checked that the lamp stayed on. Nobody had written a test for the names. An undated entry carries Helena’s signature and points back to a page already read.',
+      shelves: '23:58 · Archivist Mira left a warning before running the tests. The stable copy would keep the lights on, but erase the names on the library’s doors. On the reverse: “If the index asks for your name, close the book.”',
       grimoire: '00:04 · Someone removed the temporary branch from the index. The cat’s pawprint stayed on the page beneath it. The changes can still be reconstructed.',
     },
     choices: {
@@ -37,6 +39,9 @@ export const translations = {
       recover: 'Apply this sequence',
       clear: 'Clear the sequence',
       restart: 'Play again',
+      inspectIndex: 'Read the untitled entry',
+      rebuildIndex: 'Reconstruct the complete index',
+      lastLine: 'Read the last line',
     },
     scenes: {
       intro: ['The library · midnight', 'The Lost Commit', [
@@ -66,6 +71,19 @@ export const translations = {
       puzzle: ['Reading desk', 'Rebuild the sequence', [
         'The grimoire needs the three events in the order they happened. Select them from first to last, then apply the sequence. The timestamps are in your investigation notes.',
       ]],
+      sealedIndex: ['Reading desk', 'The untitled entry', [
+        'Helena recognizes her signature beside an entry she has no memory of writing. The date is blank. A note offers to reconstruct the complete index, including a set of doors the stable copy never listed.',
+        'The grimoire asks for her name. She can still close it and return to the library.',
+      ]],
+      beyond: ['Secret ending · Undated archive', 'The Index Beyond', [
+        'The terminal reports that every name has been restored.',
+        'Helena looks at Mira’s door. The brass plate reads HELENA. So does the next one.',
+        'Stars are hanging where the ceiling should be. Her cup is still warm. The cat is gone.',
+      ]],
+      beyondLastLine: ['Secret ending · Undated archive', 'The first commit', [
+        'The terminal records one more commit. Helena’s signature appears beneath it, dated three centuries before the library was built.',
+        'Somewhere behind the farthest door, a chair scrapes against the floor. She hears herself say, “Come in.”',
+      ]],
       forgotten: ['Ending · The lit library', 'The lights stay on', [
         'The restore finishes. The lamps steady, the doors open, and the terminal prints a single green line.',
         'Blank brass plates reflect the candlelight. Helena says “Mira” aloud, then writes the name on paper before she can forget why it matters.',
@@ -85,7 +103,7 @@ export const translations = {
     rules: [
       'Escolha onde investigar. As pistas ficam nas notas da investigação.',
       'Encontre as três pistas para liberar o enigma. Você também pode restaurar a versão estável antes disso.',
-      'Jogue no seu ritmo. Suas escolhas levam a dois finais diferentes.',
+      'Jogue no seu ritmo. Suas escolhas determinam o que a biblioteca vai lembrar.',
     ],
     restart: 'Reiniciar',
     music: 'Música ambiente',
@@ -94,9 +112,11 @@ export const translations = {
     noNotes: 'O diário está vazio. Procure pistas na biblioteca.',
     wrongOrder: 'As alterações não se encaixaram. Recomece e consulte os horários nas suas notas.',
     partial: count => `Pistas registradas: ${count} de 3.`,
+    indexHint: 'No pé da página, apareceu uma entrada onde antes havia uma linha em branco.',
+    beyondAlt: 'Helena abre o grimório enquanto portas e estantes pairam entre estrelas dentro da biblioteca.',
     clues: {
-      terminal: '00h02 · Os testes passaram em uma branch temporária. Eles verificavam se a lamparina continuava acesa. Ninguém tinha escrito um teste para os nomes.',
-      shelves: '23h58 · A arquivista Mira deixou um aviso antes de rodar os testes. A versão estável manteria as luzes acesas, mas apagaria os nomes nas portas da biblioteca.',
+      terminal: '00h02 · Os testes passaram em uma branch temporária. Eles verificavam se a lamparina continuava acesa. Ninguém tinha escrito um teste para os nomes. Uma entrada sem data traz a assinatura de Helena e aponta para uma página já lida.',
+      shelves: '23h58 · A arquivista Mira deixou um aviso antes de rodar os testes. A versão estável manteria as luzes acesas, mas apagaria os nomes nas portas da biblioteca. No verso: “Se o índice pedir seu nome, feche o livro.”',
       grimoire: '00h04 · Alguém removeu a branch temporária do índice. A pegada do gato ficou na página de baixo. Ainda dá para reconstruir as alterações.',
     },
     choices: {
@@ -114,6 +134,9 @@ export const translations = {
       recover: 'Aplicar esta sequência',
       clear: 'Limpar a sequência',
       restart: 'Jogar de novo',
+      inspectIndex: 'Ler a entrada sem título',
+      rebuildIndex: 'Reconstruir o índice completo',
+      lastLine: 'Ler a última linha',
     },
     scenes: {
       intro: ['Biblioteca · meia-noite', 'The Lost Commit', [
@@ -142,6 +165,19 @@ export const translations = {
       ]],
       puzzle: ['Mesa de leitura', 'Reconstrua a sequência', [
         'O grimório precisa dos três eventos na ordem em que aconteceram. Selecione do primeiro ao último e aplique a sequência. Os horários estão nas suas notas.',
+      ]],
+      sealedIndex: ['Mesa de leitura', 'A entrada sem título', [
+        'Helena reconhece a própria assinatura ao lado de uma entrada que não lembra de ter escrito. A data está em branco. Uma nota oferece reconstruir o índice completo, incluindo portas que nunca constaram na versão estável.',
+        'O grimório pede seu nome. Ela ainda pode fechá-lo e voltar à biblioteca.',
+      ]],
+      beyond: ['Final secreto · Arquivo sem data', 'O índice do outro lado', [
+        'O terminal informa que todos os nomes foram restaurados.',
+        'Helena olha para a porta de Mira. A placa diz HELENA. A porta seguinte também.',
+        'Há estrelas no lugar do teto. A xícara de Helena ainda está morna. O gato sumiu.',
+      ]],
+      beyondLastLine: ['Final secreto · Arquivo sem data', 'O primeiro commit', [
+        'O terminal registra mais um commit. A assinatura de Helena aparece embaixo, datada de três séculos antes da fundação da biblioteca.',
+        'Atrás da porta mais distante, uma cadeira arrasta no chão. Helena ouve a própria voz dizer: “Pode entrar.”',
       ]],
       forgotten: ['Final · A biblioteca iluminada', 'As luzes continuam acesas', [
         'A restauração termina. As lamparinas se estabilizam, as portas abrem e o terminal imprime uma única linha verde.',

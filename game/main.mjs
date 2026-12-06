@@ -8,10 +8,14 @@ const art = {
   grimoire: 'character/about-portrait.webp',
   confirm: 'character/workstation-still.png',
   puzzle: 'character/about-portrait.webp',
+  sealedIndex: 'character/about-portrait.webp',
   remembered: 'character/workstation-still.png',
 };
 const defaultArt = 'hero/helena-quest-banner.png';
 const ambience = $('ambience');
+const regularTrack = './audio/the-unwritten-archive.mp3';
+const beyondTrack = './audio/the-index-beyond.mp3';
+let soundtrack = regularTrack;
 let audioFailed = false;
 let state = newGame();
 const requestedLanguage = new URLSearchParams(location.search).get('lang');
@@ -34,17 +38,31 @@ function renderAudio() {
   $('audio-status').textContent = audioFailed ? copy.audioError : '';
 }
 
-$('sound').addEventListener('click', async () => {
+async function playAmbience() {
+  const expectedTrack = soundtrack;
   audioFailed = false;
-  if (ambience.paused) {
-    try {
-      await ambience.play();
-    } catch (error) {
-      audioFailed = error.name !== 'AbortError';
-    }
-  } else {
-    ambience.pause();
+  try {
+    await ambience.play();
+  } catch (error) {
+    if (soundtrack === expectedTrack && error.name !== 'AbortError') audioFailed = true;
   }
+  renderAudio();
+}
+
+function syncSoundtrack(isBeyond) {
+  const track = isBeyond ? beyondTrack : regularTrack;
+  if (soundtrack === track) return;
+  const wasPlaying = !ambience.paused;
+  soundtrack = track;
+  audioFailed = false;
+  ambience.src = track;
+  if (wasPlaying) void playAmbience();
+}
+
+$('sound').addEventListener('click', () => {
+  audioFailed = false;
+  if (ambience.paused) void playAmbience();
+  else ambience.pause();
   renderAudio();
 });
 for (const event of ['play', 'pause']) ambience.addEventListener(event, renderAudio);
@@ -53,6 +71,9 @@ function render(focus = false) {
   const copy = translations[language];
   const [locationName, heading, paragraphs] = copy.scenes[state.scene];
   const previousChoice = document.activeElement?.dataset.choice;
+  const isBeyond = state.scene === 'beyond' || state.scene === 'beyondLastLine';
+  document.documentElement.dataset.theme = isBeyond ? 'beyond' : 'library';
+  syncSoundtrack(isBeyond);
   document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
   $('language-control').setAttribute('aria-label', copy.language);
   for (const button of languageButtons) {
@@ -63,10 +84,13 @@ function render(focus = false) {
   $('restart').title = copy.restart;
   renderAudio();
   $('journal-title').textContent = copy.journal;
-  $('scene-art').src = `../assets/${art[state.scene] ?? defaultArt}`;
+  const artwork = $('scene-art');
+  artwork.src = isBeyond ? './art/the-index-beyond.webp' : `../assets/${art[state.scene] ?? defaultArt}`;
+  artwork.alt = isBeyond ? copy.beyondAlt : '';
   $('location').textContent = locationName;
   $('scene-title').textContent = heading;
-  listText($('story'), paragraphs, 'p');
+  const showIndexHint = state.scene === 'grimoire' && state.hiddenIndex;
+  listText($('story'), showIndexHint ? [...paragraphs, copy.indexHint] : paragraphs, 'p');
   $('rules').hidden = state.scene !== 'intro';
   $('rules-title').textContent = copy.rulesTitle;
   listText($('rules-list'), copy.rules, 'li');

@@ -3,7 +3,7 @@ export const events = ['passing', 'missing', 'warning'];
 const chronologicalOrder = ['warning', 'passing', 'missing'];
 
 export function newGame() {
-  return { scene: 'intro', notes: [], sequence: [], feedback: null };
+  return { scene: 'intro', notes: [], sequence: [], feedback: null, hiddenIndex: false };
 }
 
 export function actions(state) {
@@ -14,8 +14,15 @@ export function actions(state) {
       return [...locations, 'restore', ...(state.notes.length === locations.length ? ['puzzle'] : [])];
     case 'terminal':
     case 'shelves':
-    case 'grimoire':
       return ['library'];
+    case 'grimoire':
+      return state.hiddenIndex ? ['inspectIndex', 'library'] : ['library'];
+    case 'sealedIndex':
+      return ['rebuildIndex', 'library'];
+    case 'beyond':
+      return ['lastLine'];
+    case 'beyondLastLine':
+      return ['restart'];
     case 'puzzle':
       return [
         ...events.filter(event => !state.sequence.includes(event)),
@@ -38,8 +45,13 @@ export function advance(state, action) {
   if (action === 'restart') return newGame();
   if (action === 'investigate' || action === 'library') return { ...state, scene: 'library', feedback: null };
   if (locations.includes(action)) {
-    return { ...state, scene: action, notes: [...new Set([...state.notes, action])] };
+    const hiddenIndex = state.hiddenIndex || (action === 'grimoire' &&
+      locations.every(location => state.notes.includes(location)));
+    return { ...state, scene: action, notes: [...new Set([...state.notes, action])], hiddenIndex };
   }
+  if (action === 'inspectIndex') return { ...state, scene: 'sealedIndex' };
+  if (action === 'rebuildIndex') return { ...state, scene: 'beyond' };
+  if (action === 'lastLine') return { ...state, scene: 'beyondLastLine' };
   if (events.includes(action)) {
     return { ...state, sequence: [...state.sequence, action], feedback: null };
   }

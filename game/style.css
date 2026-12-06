@@ -99,3 +99,20 @@ h1 { margin: .3rem 0 1rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, seri
 .choices button { text-align: left; overflow-wrap: anywhere; }
 #sequence { padding-left: 1.5rem; color: var(--quiet); }
 [hidden] { display: none !important; }
+
+:root[data-theme="beyond"] {
+  color: #e8efec;
+  background: #0b1017;
+  --panel: #101b22;
+  --edge: #638980;
+  --gold: #b9e1d6;
+  --quiet: #c8d9d6;
+}
+[data-theme="beyond"] .scene-art {
+  aspect-ratio: 3;
+  object-fit: contain;
+}
+[data-theme="beyond"] button,
+[data-theme="beyond"] .back-button { background: #192a32; }
+[data-theme="beyond"] button:hover,
+[data-theme="beyond"] .back-button:hover { background: #263c44; }
