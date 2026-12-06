@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="assets/hero/hero-banner.svg" width="100%" alt="Pixel-art title screen. Maria Helena Souza, Application Developer and Software Engineer, drawn as Helena the Code Mage casting a ring of code in a moonlit library beside a glowing orb lamp.">
+  <img src="assets/hero/hero-banner.svg" width="100%" alt="Pixel-art title screen. Maria Helena Souza, Application Developer and Software Engineer, drawn as Helena the Code Mage in violet robes, casting an arcane circle of code above a floating grimoire in a moonlit library beside a glowing orb lamp.">
 </p>
 
 <h1 align="center">Maria Helena Souza</h1>
@@ -40,7 +40,7 @@
 ## Character sheet
 
 <p align="center">
-  <img src="assets/character/portrait.svg" width="224" alt="Pixel portrait of Helena: shoulder-length dark-brown hair with a centre part, brown eyes, a calm smile, a midnight-blue robe with gold trim and a teal crystal pendant.">
+  <img src="assets/character/portrait.svg" width="260" alt="Animated pixel portrait of Helena: wavy shoulder-length dark-brown hair with caramel highlights, brown almond-shaped eyes, a calm smile, a high indigo collar with a gold crescent clasp and an amethyst, and a violet mantle.">
 </p>
 
 I'm an **Application Developer at IBM**, based in Rio de Janeiro. I work across the stack, from interfaces in React and Angular to services in Node.js and Django, with TypeScript holding most of it together.
@@ -172,7 +172,7 @@ I'm glad to talk about software engineering, full-stack roles, AI projects or co
   <br>
 
 <p align="center">
-  <img src="assets/character/character-sheet.svg" width="100%" alt="Character sheet for Helena, the Code Mage: front portrait, full-body front, three-quarter, side and back views, a casting pose, the colour palette and locked traits.">
+  <img src="assets/character/character-sheet.svg" width="100%" alt="Character sheet for Helena, the Code Mage: portrait; full-body front, three-quarter, side and back views with her amethyst staff; a casting pose with an arcane circle and grimoire; artefact studies, the colour palette and locked traits.">
 </p>
 
 Every image here is original pixel art, drawn from code on a single pixel grid with a fixed palette. The generator uses only Python's standard library and lives in [`tools/`](tools/), and [`assets/README.md`](assets/README.md) explains how to rebuild it. The animation is pure CSS inside each SVG, and it stops if your system asks for reduced motion. The page uses no trackers, external widgets or JavaScript.

@@ -264,7 +264,7 @@ def main():
 def build_scenes():
     import scenes
     save("hero/hero-banner.svg", scenes.hero(), 840)
-    save("character/portrait.svg", scenes.portrait(), 224)
+    save("character/portrait.svg", scenes.portrait(), 260)
     save("character/workstation.svg", scenes.workstation(), 800)
     save("character/character-sheet.svg", scenes.character_sheet(), 840)
 

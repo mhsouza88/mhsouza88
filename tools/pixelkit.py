@@ -6,23 +6,24 @@ so the artwork stays crisp at any scale and needs no web fonts.
 from __future__ import annotations
 
 PALETTE = {
-    "navy": "#0E1230",     # midnight navy (background)
-    "navy2": "#141A3F",    # panel fill
-    "indigo": "#1E2257",
-    "violet": "#4B3F72",
-    "lav": "#B8A9D9",      # soft lavender
-    "lav2": "#8A7DB5",
-    "gold": "#C9A54C",     # antique gold
-    "gold2": "#8A6D2B",    # gold shadow
-    "gold3": "#E8CF86",    # gold highlight
-    "char": "#1A1A22",     # dark charcoal
-    "teal": "#3FA7A3",
-    "teal2": "#2A6F75",
-    "teal3": "#8FE0D6",
-    "parch": "#E9DFC4",    # parchment
-    "parch2": "#BFAF8A",
+    # Core palette from Helena's character sheet (Dec 2026)
+    "navy": "#101426",     # midnight navy (background)
+    "navy2": "#171B33",    # panel fill
+    "indigo": "#292044",   # arcane indigo
+    "violet": "#624589",   # mystic violet
+    "lav": "#AA8DCC",      # moonlight lavender
+    "lav2": "#8467AE",
+    "gold": "#D4B477",     # ancient gold
+    "gold2": "#9C7F45",    # gold shadow
+    "gold3": "#F0DDAA",    # gold highlight
+    "char": "#15111F",     # outline
+    "teal": "#69B6B1",     # digital magic teal
+    "teal2": "#3F7F7B",
+    "teal3": "#ADE3DE",
+    "parch": "#EFE4CC",    # parchment text
+    "parch2": "#C5B596",
     "ink": "#2B2238",
-    "white": "#F4F1FA",
+    "white": "#F7F3FB",
     "red": "#9E3B4A",
     "red2": "#6B2333",
 }

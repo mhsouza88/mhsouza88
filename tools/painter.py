@@ -9,43 +9,49 @@ import math
 # Character palette (Helena, the Code Mage). Taken from the approved photo:
 # dark-brown hair with warm caramel lights, fair warm skin, brown eyes.
 CHAR_KEY = {
-    "K": "#1B1020",  # deep outline
-    "h": "#24161A",  # hair deep
-    "H": "#3A2320",  # hair base
-    "j": "#53322A",  # hair mid
-    "J": "#7A4C37",  # hair caramel light
-    "q": "#6A4C86",  # violet rim light on hair
-    "s": "#EFC4AA",  # skin
-    "S": "#DBA38B",  # skin shade
-    "z": "#B97D6C",  # skin deep shade
-    "x": "#FADFCC",  # skin light
-    "b": "#EDB3A2",  # blush
-    "m": "#8C5246",  # skin line
-    "e": "#2A1613",  # lash / pupil
-    "i": "#6E3F27",  # iris
-    "I": "#A26A43",  # iris light
-    "w": "#FFF8F2",  # eye white / highlight
-    "W": "#E2D2CC",  # eye white shade
-    "B": "#3A2320",  # brow
-    "l": "#CB8180",  # lip
-    "L": "#A55E60",  # lip line
-    "r": "#262B68",  # robe indigo
-    "R": "#171A45",  # robe dark
-    "v": "#4B3F72",  # cloak violet
-    "V": "#6F5FA0",  # cloak light
-    "u": "#352C57",  # cloak shade
-    "g": "#C9A54C",  # gold
-    "G": "#E8CF86",  # gold light
-    "d": "#8A6D2B",  # gold dark
-    "t": "#3FA7A3",  # teal
-    "T": "#8FE0D6",  # teal light
-    "k": "#2A6F75",  # teal dark
-    "n": "#141119",  # inner top
-    "N": "#25202D",  # inner top light
-    "p": "#E9DFC4",  # parchment
-    "P": "#BFAF8A",  # parchment shade
+    "K": "#150F1E",  # deep outline
+    "h": "#21120F",  # hair deep
+    "H": "#3A2117",  # hair base
+    "j": "#5C3320",  # hair mid
+    "J": "#8C522B",  # hair caramel
+    "X": "#C2813F",  # hair caramel shine
+    "q": "#7A55A6",  # violet rim light on hair
+    "s": "#F1C6A8",  # skin
+    "S": "#DCA386",  # skin shade
+    "z": "#B97A63",  # skin deep shade
+    "x": "#FBE0CB",  # skin light
+    "b": "#EFAF9C",  # blush
+    "m": "#8A4E40",  # skin line
+    "e": "#24120E",  # lash / pupil
+    "i": "#6A3A1F",  # iris
+    "I": "#A9683A",  # iris amber
+    "w": "#FFF8F2",  # highlight
+    "W": "#E6D7D2",  # eye white
+    "B": "#3A1F17",  # brow
+    "l": "#D48A84",  # lip
+    "L": "#A85F5E",  # lip line
+    "r": "#3E2B5E",  # robe purple
+    "R": "#292044",  # robe indigo (shade)
+    "v": "#624589",  # mantle violet
+    "V": "#8565AE",  # mantle light
+    "u": "#4A3470",  # mantle shade
+    "g": "#D4B477",  # gold
+    "G": "#F0DDAA",  # gold light
+    "d": "#9C7F45",  # gold dark
+    "t": "#69B6B1",  # teal
+    "T": "#ADE3DE",  # teal light
+    "k": "#3F7F7B",  # teal dark
+    "M": "#AA8DCC",  # amethyst
+    "Q": "#6E4A9E",  # amethyst deep
+    "Z": "#E7DAF7",  # amethyst glint
+    "O": "#80522F",  # leather
+    "U": "#4E301C",  # leather dark
+    "n": "#1B1530",  # high collar
+    "N": "#2E2550",  # collar light
+    "p": "#EFE4CC",  # parchment
+    "P": "#C5B596",  # parchment shade
     "o": "#2B2238",  # ink
-    "c": "#1A1A22",  # charcoal
+    "c": "#15111F",  # charcoal
     "y": "#F3C969",  # candle light
     "Y": "#FFF1C1",  # flame core
     "a": "#5A4030",  # wood

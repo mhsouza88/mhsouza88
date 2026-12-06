@@ -1,7 +1,7 @@
 <!-- Versão em português do README principal. Mantenha as duas versões em sincronia. -->
 
 <p align="center">
-  <img src="assets/hero/hero-banner.svg" width="100%" alt="Tela de título em pixel art. Maria Helena Souza, Application Developer e Engenheira de Software, desenhada como Helena, a Maga do Código, conjurando um anel de código em uma biblioteca ao luar, ao lado de uma luminária de globo acesa.">
+  <img src="assets/hero/hero-banner.svg" width="100%" alt="Tela de título em pixel art. Maria Helena Souza, Application Developer e Engenheira de Software, desenhada como Helena, a Maga do Código, de vestes violeta, conjurando um círculo arcano de código sobre um grimório flutuante, em uma biblioteca ao luar, ao lado de uma luminária de globo acesa.">
 </p>
 
 <h1 align="center">Maria Helena Souza</h1>
@@ -27,7 +27,7 @@
 ## Ficha da personagem
 
 <p align="center">
-  <img src="assets/character/portrait.svg" width="224" alt="Retrato em pixel art de Helena: cabelo castanho-escuro na altura dos ombros, repartido ao meio, olhos castanhos, sorriso tranquilo, manto azul-meia-noite com detalhes dourados e um pingente de cristal verde-azulado.">
+  <img src="assets/character/portrait.svg" width="260" alt="Retrato animado em pixel art de Helena: cabelo castanho-escuro ondulado na altura dos ombros, com mechas caramelo, olhos castanhos amendoados, sorriso tranquilo, gola alta índigo com fecho dourado em forma de lua crescente e uma ametista, e um manto violeta.">
 </p>
 
 Sou **Application Developer na IBM**, no Rio de Janeiro. Trabalho em todas as camadas da aplicação, de interfaces em React e Angular a serviços em Node.js e Django, com TypeScript conectando boa parte disso.
@@ -159,7 +159,7 @@ Gosto de conversar sobre engenharia de software, vagas full stack, projetos de I
   <br>
 
 <p align="center">
-  <img src="assets/character/character-sheet.svg" width="100%" alt="Ficha de referência de Helena, a Maga do Código: retrato frontal, corpo inteiro de frente, de três quartos, de lado e de costas, uma pose de conjuração, a paleta de cores e os traços fixos.">
+  <img src="assets/character/character-sheet.svg" width="100%" alt="Ficha de referência de Helena, a Maga do Código: retrato; corpo inteiro de frente, de três quartos, de lado e de costas com o cajado de ametista; pose de conjuração com círculo arcano e grimório; estudos de artefatos, paleta de cores e traços fixos.">
 </p>
 
 Todas as imagens são pixel art original, desenhada por código em uma única grade de pixels com uma paleta fixa. O gerador usa apenas a biblioteca padrão do Python e está em [`tools/`](tools/). O arquivo [`assets/README.md`](assets/README.md) explica como gerar tudo de novo. As animações são CSS puro dentro de cada SVG e param quando o sistema pede movimento reduzido. A página não usa rastreadores, widgets externos nem JavaScript.

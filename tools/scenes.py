@@ -18,7 +18,8 @@ FLICKER = (
     "@keyframes fk{0%,100%{opacity:1}30%{opacity:.75}55%{opacity:.95}80%{opacity:.7}}"
     ".fk{animation:fk 1.6s steps(1) infinite}"
 )
-GLOW = "@keyframes gl{0%,100%{opacity:.45}50%{opacity:1}}.gl{animation:gl 3.5s ease-in-out infinite}"
+GLOW = ("@keyframes gl{0%,100%{opacity:.45}50%{opacity:1}}.gl{animation:gl 3.5s ease-in-out infinite}"
+        "@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}.bob{animation:bob 4s steps(2) infinite}")
 TW = "@keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}.tw{animation:tw 5s steps(4) infinite}.t2{animation-delay:-2.5s}"
 
 
@@ -139,14 +140,16 @@ def hero():
     candle(c, 75, 66)
     # Helena (casting)
     b, eo, ec = C.body("front", "cast")
-    ring = Grid(40, 78); C.spell_ring(ring, 8, 10)
+    ring = Grid(44, 80); C.arcane_circle(ring, 7, 7)
+    book = Grid(44, 80); C.grimoire_open(book, 30, 40)
     c.begin("br")
-    put(c, 32, 8, b)
-    c.begin("eo"); put(c, 32, 8, eo); c.end()
-    c.begin("ec"); put(c, 32, 8, ec); c.end()
+    put(c, 30, 8, b)
+    c.begin("eo"); put(c, 30, 8, eo); c.end()
+    c.begin("ec"); put(c, 30, 8, ec); c.end()
     c.end()
-    c.begin("gl"); put(c, 32, 8, ring); c.end()
-    runes(c, [(30, 4, "<", "teal3"), (66, 36, "/>", "lav"), (22, 30, "+", "gold3")])
+    c.begin("gl"); put(c, 30, 8, ring); c.end()
+    c.begin("bob"); put(c, 30, 8, book); c.end()
+    runes(c, [(66, 36, "<", "teal3"), (72, 30, "/>", "lav"), (20, 30, "+", "gold3")])
     # text panel
     px0 = 93
     c.frame(px0, 11, 141, 70, fill="#10143A")
@@ -163,28 +166,23 @@ def hero():
 
 # ------------------------------------------------------------------ portrait
 def portrait():
-    b, eo, ec = C.portrait_front()
-    c = Canvas(56, 68, 4, title="Animated pixel portrait of Helena, the Code Mage",
-               desc="Anime-style pixel portrait: shoulder-length dark-brown hair with a centre part, brown eyes, "
-                    "a calm smile, midnight robe with gold trim and a teal crystal pendant.")
+    b, eo, ec = C.portrait_hd()
+    c = Canvas(104, 128, 2, title="Animated pixel portrait of Helena, the Code Mage",
+               desc="Anime-style pixel portrait: wavy shoulder-length dark-brown hair with caramel lights, almond "
+                    "brown eyes, a calm smile, a high indigo collar, a violet mantle and a gold crescent clasp.")
     c.css += [BLINK, BREATHE, TW]
-    c.frame(0, 0, 56, 68, fill="#1C1A44")
-    # backdrop: violet shelf glow and warm lamp bloom, as in the photo
-    c.rect(4, 4, 48, 60, "#1C1A44")
-    for i, col in enumerate(("#241F52", "#2C2560", "#352C6E")):
-        c.rect(40 + i * 3, 4, 12 - i * 3, 60, col)
-    c.rect(4, 44, 10, 20, "#2A2242"); c.rect(4, 48, 7, 16, "#3A2A3E")
-    c.begin("tw"); c.star(9, 10, "lav"); c.star(46, 14, "lav2"); c.end()
+    c.rect(0, 0, 104, 128, "#1A1530")
+    for i, col in enumerate(("#211A3C", "#2A2048", "#332656")):
+        c.rect(78 + i * 6, 0, 26 - i * 6, 128, col)
+    c.rect(4, 86, 18, 38, "#2A2040"); c.rect(4, 94, 12, 30, "#3A2A3E")   # warm lamp glow, as in the photo
+    c.begin("tw"); c.star(16, 18, "lav", big=True); c.star(90, 26, "lav2"); c.star(84, 60, "lav2"); c.end()
     c.begin("br")
-    put(c, 4, 4, b)
-    c.begin("eo"); put(c, 4, 4, eo); c.end()
-    c.begin("ec"); put(c, 4, 4, ec); c.end()
+    put(c, 4, 6, b)
+    c.begin("eo"); put(c, 4, 6, eo); c.end()
+    c.begin("ec"); put(c, 4, 6, ec); c.end()
     c.end()
-    c.rect(4, 60, 48, 4, "gold2")
-    c.frame(0, 0, 56, 68, fill="none") if False else None
-    # re-draw border on top so the bust is cropped cleanly
-    c.rect(0, 0, 56, 4, "navy"); c.rect(0, 64, 56, 4, "navy"); c.rect(0, 0, 4, 68, "navy"); c.rect(52, 0, 4, 68, "navy")
-    _border(c, 56, 68)
+    c.rect(0, 0, 104, 4, "navy"); c.rect(0, 124, 104, 4, "navy"); c.rect(0, 0, 4, 128, "navy"); c.rect(100, 0, 4, 128, "navy")
+    _border(c, 104, 128)
     return c
 
 
@@ -203,8 +201,7 @@ def workstation():
     c = Canvas(200, 84, 4, title="Helena at her enchanted workstation",
                desc="Helena, seen from behind, works at a desk under a floating crystal screen of code, with an "
                     "orb lamp, a candle, a plant and a stack of books.")
-    c.css += [FLICKER, GLOW, FLOAT, TW,
-              "@keyframes ty{0%{width:0}100%{width:40px}}"]
+    c.css += [FLICKER, GLOW, FLOAT, TW]
     c.frame(0, 0, 200, 84, fill="navy")
     sky(c, 4, 4, 192, 76)
     bookshelf(c, 150, 10, 40, rows=4, gap=15)
@@ -231,9 +228,11 @@ def workstation():
     orb_lamp(c, 140, 62)
     candle(c, 60, 56)
     # Helena from behind, seated
-    b, _, _ = C.body("back", "hold")
+    b, _, _ = C.body("back", "seated")
     crop = b.rows()[:46]
-    put(c, 80, 30, crop)
+    put(c, 78, 30, crop)
+    book = Grid(44, 80); C.grimoire_open(book, 0, 0)
+    c.begin("bob"); put(c, 120, 44, book.rows()[:8]); c.end()
     c.rect(84, 76, 32, 4, "#3B2A20")  # chair
     c.rect(4, 80, 192, 0, "navy")
     return c
@@ -241,39 +240,69 @@ def workstation():
 
 # ------------------------------------------------------------------ character sheet
 def character_sheet():
-    c = Canvas(240, 140, 4, title="Character sheet: Helena, the Code Mage",
-               desc="Reference sheet locking the character design: front portrait, full body in front, "
-                    "three-quarter, side and back views, a casting pose, and the colour palette.")
+    c = Canvas(270, 160, 4, title="Character sheet: Helena, the Code Mage",
+               desc="Reference sheet locking the character design: high-resolution portrait, full body in front, "
+                    "three-quarter, side and back views, a casting pose with the arcane circle and grimoire, "
+                    "accessory studies and the colour palette.")
     c.css += [BLINK, GLOW]
-    c.frame(0, 0, 240, 140, fill="navy")
-    c.text(8, 8, "CHARACTER SHEET", "gold3", shadow="gold2")
-    c.text(232 - text_width("THE CODE MAGE"), 8, "THE CODE MAGE", "lav")
-    # portrait panel
-    b, eo, ec = C.portrait_front()
-    c.rect(8, 20, 50, 62, "gold2"); c.rect(9, 21, 48, 60, "#1C1A44")
-    put(c, 9, 21, b)
-    c.begin("eo"); put(c, 9, 21, eo); c.end(); c.begin("ec"); put(c, 9, 21, ec); c.end()
-    c.text(8, 86, "PORTRAIT", "lav")
-    # turnaround
+    c.frame(0, 0, 270, 160, fill="navy")
+    c.text(8, 8, "HELENA", "gold3", shadow="gold2")
+    c.text(8 + text_width("HELENA "), 8, "THE CODE MAGE", "lav")
+    c.text(262 - text_width("ARCANE ENGINEER"), 8, "ARCANE ENGINEER", "parch2")
+    # portrait panel (portrait is drawn at 2x density, as JRPG dialogue portraits are)
+    b, eo, ec = C.portrait_hd()
+    c.rect(8, 19, 50, 62, "gold2"); c.rect(9, 20, 48, 60, "#1A1530")
+    c.begin("", 'transform="translate(9 20) scale(0.5)"')
+    put(c, 0, 0, b)
+    c.begin("eo"); put(c, 0, 0, eo); c.end(); c.begin("ec"); put(c, 0, 0, ec); c.end()
+    c.end()
+    c.text(8, 85, "PORTRAIT", "lav")
+    # turnaround and casting
     views = [("front", "hold", "FRONT"), ("three_quarter", "hold", "3/4"), ("side", "hold", "SIDE"),
              ("back", "hold", "BACK"), ("front", "cast", "CAST")]
     for i, (v, p, label) in enumerate(views):
-        x = 62 + i * 35
+        x = 62 + i * 40
         bb, o, e = C.body(v, p)
-        rows = [r[2:38] for r in bb.rows()]
-        put(c, x, 20, rows)
+        put(c, x, 18, [r[2:42] for r in bb.rows()])
         if v != "back":
-            put(c, x, 20, [r[2:38] for r in o.rows()])
+            put(c, x, 18, [r[2:42] for r in o.rows()])
         if p == "cast":
-            ring = Grid(40, 78); C.spell_ring(ring, 8, 10)
-            c.begin("gl"); put(c, x, 20, [r[2:38] for r in ring.rows()]); c.end()
-        c.text_center(x + 18, 100, label, "lav")
+            ring = Grid(44, 80); C.arcane_circle(ring, 7, 7)
+            book = Grid(44, 80); C.grimoire_open(book, 28, 40)
+            c.begin("gl"); put(c, x, 18, [r[2:42] for r in ring.rows()]); c.end()
+            put(c, x, 18, [r[2:42] for r in book.rows()])
+        c.text_center(x + 20, 100, label, "lav")
+    # accessory studies
+    c.text(8, 112, "ARTEFACTS", "lav")
+    st = Grid(14, 40); C._staff(st, 6, 0, 40)
+    put(c, 10, 120, st.rows()[:34])
+    gr = Grid(16, 14)
+    gr.stamp(0, 0, [
+        " UUUUUUUUUUUU  ",
+        "UOOOOOOOOOOOOU ",
+        "UOgOOOOOOOOgOUp",
+        "UOOOOMOOOMOOOUp",
+        "UOOOMOOMOOMOOUp",
+        "UOOMOOOMOOOMOUp",
+        "UOOOMOMOOOMOOUp",
+        "UOOOOMOOOMOOOUp",
+        "UOgOOOOOOOOgOUp",
+        "UOOOOOOOOOOOOUP",
+        " UUUUUUUUUUUUP ",
+    ])
+    put(c, 28, 124, gr)
+    pd = Grid(8, 10); pd.stamp(0, 0, ["d    d", " d  d ", "  dd  ", "  MM  ", " MZMM ", " MMMQ ", "  MQ  ", "   Q  "])
+    put(c, 50, 124, pd)
+    circ = Grid(20, 20); C.arcane_circle(circ, 10, 10, 8)
+    put(c, 62, 120, circ)
     # palette
-    c.text(8, 110, "PALETTE", "lav")
-    sw = ["#3A2320", "#7A4C37", "#EFC4AA", "#DBA38B", "#6E3F27", "#262B68", "#4B3F72", "#C9A54C", "#3FA7A3", "#6A4C86"]
+    c.text(92, 112, "PALETTE", "lav")
+    sw = ["#101426", "#292044", "#624589", "#AA8DCC", "#D4B477", "#69B6B1", "#3A2117", "#8C522B", "#F1C6A8", "#6A3A1F"]
     for i, col in enumerate(sw):
-        c.rect(8 + i * 12, 120, 10, 10, "gold2"); c.rect(9 + i * 12, 121, 8, 8, col)
-    c.text(136, 108, "DARK BROWN HAIR", "parch2")
-    c.text(136, 117, "CENTRE PART", "parch2")
-    c.text(136, 126, "BROWN EYES", "parch2")
+        c.rect(92 + i * 11, 122, 9, 9, "gold2"); c.rect(93 + i * 11, 123, 7, 7, col)
+    c.text(92, 136, "MAGIC   HAIR SKIN EYES", "parch2") if False else None
+    # locked traits
+    c.text(200, 112, "LOCKED", "lav")
+    for i, t in enumerate(("WAVY HAIR", "DARK BROWN", "BROWN EYES", "NO HAT")):
+        c.text(200, 121 + i * 9, t, "parch2")
     return c
