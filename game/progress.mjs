@@ -30,8 +30,7 @@ export function saveRun(storage, state) {
 const languageKey = 'helenas-quest:lost-commit:language';
 const isLanguage = value => value === 'en' || value === 'pt';
 
-export function loadLanguage(storage, requestedLanguage) {
-  if (isLanguage(requestedLanguage)) return requestedLanguage;
+export function loadLanguage(storage) {
   try {
     const saved = storage?.getItem(languageKey);
     if (isLanguage(saved)) return saved;

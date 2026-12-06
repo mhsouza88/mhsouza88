@@ -166,7 +166,7 @@ Illustrated seals for the credentials listed below.
 <p align="center">A short browser mystery about a missing commit and a library that is forgetting its names.</p>
 
 <p align="center">
-  <a href="https://mhsouza88.github.io/mhsouza88/game/" target="_blank" rel="noopener noreferrer"><img src="assets/ui/play-now.png" width="220" alt="Play The Lost Commit"></a>
+  <a href="https://mhsouza88.github.io/mhsouza88/game/?v=2" target="_blank" rel="noopener noreferrer"><img src="assets/ui/play-now.png" width="220" alt="Play The Lost Commit"></a>
 </p>
 
 <p align="center">

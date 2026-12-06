@@ -1,6 +1,6 @@
 import { actions, advance, newGame } from './engine.mjs';
 import { translations } from './story.mjs';
-import { loadLanguage, loadRun, saveLanguage, saveRun } from './progress.mjs';
+import { loadLanguage, loadRun, saveLanguage, saveRun } from './progress.mjs?v=2';
 
 const $ = id => document.getElementById(id);
 const art = {
@@ -24,8 +24,7 @@ const storage = (() => {
 })();
 let state = loadRun(storage) ?? newGame();
 $('journal').parentElement.open = state.notes.length > 0;
-const requestedLanguage = new URLSearchParams(location.search).get('lang');
-let language = loadLanguage(storage, requestedLanguage);
+let language = loadLanguage(storage);
 const languageButtons = document.querySelectorAll('[data-language]');
 
 function listText(element, values, tag) {
@@ -148,11 +147,6 @@ for (const button of languageButtons) {
   button.addEventListener('click', () => {
     language = button.dataset.language;
     saveLanguage(storage, language);
-    const url = new URL(window.location.href);
-    if (url.searchParams.has('lang')) {
-      url.searchParams.delete('lang');
-      window.history.replaceState(window.history.state, '', url);
-    }
     render();
   });
 }
