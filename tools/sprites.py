@@ -282,3 +282,30 @@ BOWL = [  # AI ingredient insight
     "                ",
     "                ",
 ]
+
+GLOBE = [
+    "   ooooo   ",
+    "  otkTTko  ",
+    " otTkkTTko ",
+    "otTTkkkTkko",
+    "okkTTkkkTko",
+    "okkkTTTkkko",
+    "oTkkkTTkkko",
+    "oTTkkkkTkko",
+    " oTTkkkTko ",
+    "  okkkkko  ",
+    "   ooooo   ",
+]
+HALL = [
+    "     o     ",
+    "    ogo    ",
+    "   ogGgo   ",
+    "  oggggg o ",
+    " ooooooooo ",
+    " olPlPlPlo ",
+    " olPlPlPlo ",
+    " olPlPlPlo ",
+    " olPlPlPlo ",
+    "oddddddddo ",
+    "ooooooooooo",
+]

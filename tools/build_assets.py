@@ -172,22 +172,79 @@ def quest_card(slug, title, sub, emblem):
 
 
 # ---------------------------------------------------------------- seals
+SEAL_COLOURS = {  # wax colours per issuer; no logos are used
+    "google": {"r": "teal", "R": "teal2"},
+    "microsoft": {"r": "lav2", "R": "violet"},
+    "oracle": {"r": "red", "R": "red2"},
+}
 SEALS = [
-    ("az-900", "AZ-900", "AZURE"),
-    ("oci-foundations", "1Z0-1085-23", "OCI"),
-    ("oci-ai-foundations", "1Z0-1122-23", "OCI AI"),
+    ("gemini-agent-development", "google", "GOOGLE", "GEMINI", "AGENT DEV"),
+    ("gemini-deployment", "google", "GOOGLE", "GEMINI", "DEPLOYMENT"),
+    ("az-900", "microsoft", "MICROSOFT", "AZURE", "AZ-900"),
+    ("oci-foundations-2025", "oracle", "ORACLE", "OCI 2025", "1Z0-1085-25"),
+    ("oracle-data-platform-2025", "oracle", "ORACLE", "DATA 2025", "1Z0-1195-25"),
+    ("agentic-ai-foundations", "oracle", "ORACLE", "AGENTIC AI", "1Z0-1157-26"),
 ]
 
 
-def seal(slug, code, school):
-    w = max(48, text_width(code) + 10)
-    c = Canvas(w, 44, 3, title=f"Seal: {code} certification")
+def seal(slug, issuer, issuer_label, line1, line2):
+    w = 76
+    c = Canvas(w, 54, 3, title=f"Seal: {issuer_label.title()} {line1.title()} {line2} certification")
     c.css.append(GLOW)
-    c.frame(0, 0, w, 44, fill="navy2", corners=False)
-    c.sprite(w // 2 - 8, 4, S.SEAL, S.KEY)
-    c.text_center(w // 2, 23, school, "lav")
-    c.text_center(w // 2, 33, code, "parch")
+    c.frame(0, 0, w, 54, fill="navy2", corners=False)
+    key = dict(S.KEY); key.update(SEAL_COLOURS[issuer])
+    c.sprite(w // 2 - 8, 4, S.SEAL, key)
+    c.begin("glow"); c.px(w // 2 + 1, 9, "gold3"); c.end()
+    c.text_center(w // 2, 23, issuer_label, "lav")
+    c.text_center(w // 2, 33, line1, "parch")
+    c.text_center(w // 2, 42, line2, "parch2")
     save(f"seals/{slug}.svg", c, w * 3)
+
+
+# ---------------------------------------------------------------- journey map
+JOURNEY = [
+    (S.GLOBE, "IR DEGREE", "UFRRJ", "top"),
+    (S.SCHOOLS["design"], "BOOTCAMPS", "HACKATHONS", "bottom"),
+    (S.SCHOOLS["backend"], "SOFTWARE ENG", "BSC + MBA", "top"),
+    (S.HALL, "IBM", "APP DEVELOPER", "bottom"),
+    (S.SCHOOLS["ai"], "NEXT QUEST", "AGENTIC AI", "top"),
+]
+
+
+def journey_map():
+    c = Canvas(240, 76, 4, title="Journey map",
+               desc="A path through five waypoints: International Relations, bootcamps and hackathons, "
+                    "Software Engineering bachelor's and MBA, Application Developer at IBM, and the next quest, agentic AI.")
+    c.css.append(GLOW + TWINKLE)
+    c.frame(0, 0, 240, 76, fill="navy")
+    c.begin("tw")
+    for (x, y) in ((40, 12), (96, 58), (150, 10), (200, 58), (12, 56), (230, 30)):
+        c.star(x, y, "lav2")
+    c.end()
+    xs = [24, 72, 120, 168, 216]
+    ys = {"top": 23, "bottom": 39}
+    pts = [(x, ys[pos] + 6) for x, (_, _, _, pos) in zip(xs, JOURNEY)]
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        n = x1 - x0
+        for k in range(0, n, 2):
+            c.px(x0 + k, round(y0 + (y1 - y0) * k / n), "gold" if (k // 2) % 2 == 0 else "gold2")
+    for i, (x, (spr, l1, l2, pos)) in enumerate(zip(xs, JOURNEY)):
+        y = ys[pos]
+        last = i == len(JOURNEY) - 1
+        c.rect(x - 7, y - 1, 15, 15, "gold2"); c.rect(x - 6, y, 13, 13, "teal2" if last else "indigo")
+        if last:
+            c.begin("glow"); c.rect(x - 6, y, 13, 13, "teal"); c.end()
+        c.sprite(x - 5, y + 1, spr, S.KEY)
+
+        def place(txt, ty, col):
+            w = text_width(txt)
+            tx = min(max(x - w // 2, 6), 234 - w)
+            c.text(tx, ty, txt, col)
+        if pos == "top":
+            place(l1, 6, "parch"); place(l2, 14, "lav")
+        else:
+            place(l1, 56, "parch"); place(l2, 64, "lav")
+    save("ui/journey-map.svg", c, 840)
 
 
 def main():
@@ -201,7 +258,17 @@ def main():
         quest_card(*q)
     for s in SEALS:
         seal(*s)
+    journey_map()
+
+
+def build_scenes():
+    import scenes
+    save("hero/hero-banner.svg", scenes.hero(), 840)
+    save("character/portrait.svg", scenes.portrait(), 224)
+    save("character/workstation.svg", scenes.workstation(), 800)
+    save("character/character-sheet.svg", scenes.character_sheet(), 840)
 
 
 if __name__ == "__main__":
     main()
+    build_scenes()

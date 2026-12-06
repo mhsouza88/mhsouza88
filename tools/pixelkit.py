@@ -123,21 +123,44 @@ class Canvas:
         self._out().append("".join(g))
 
     def sprite(self, x0, y0, rows: list[str], key: dict[str, str]):
-        """Draw a sprite given as strings; merges horizontal runs per colour."""
-        for dy, row in enumerate(rows):
+        """Draw a sprite given as strings. Runs are merged across rows and
+        columns (the cells of one sprite never overlap, so order is free)."""
+        open_runs: dict[tuple, list] = {}
+        done = []
+        for dy, row in enumerate(rows + [""]):
+            runs = []
             run_c, run_x = None, 0
             for dx, ch in enumerate(row + " "):
                 c = key.get(ch) if ch != " " else None
                 if c != run_c:
                     if run_c:
-                        self.rect(x0 + run_x, y0 + dy, dx - run_x, 1, run_c)
+                        runs.append((run_x, dx - run_x, run_c))
                     run_c, run_x = c, dx
+            nxt = {}
+            for r in runs:
+                if r in open_runs:
+                    open_runs[r][3] += 1
+                    nxt[r] = open_runs.pop(r)
+                else:
+                    nxt[r] = [r[0], dy, r[1], 1, r[2]]
+            done.extend(open_runs.values())
+            open_runs = nxt
+        for x, y, w, h, c in done:
+            self.rect(x0 + x, y0 + y, w, h, c)
         return self
 
     def text(self, x, y, s: str, color="gold", scale: int = 1, shadow: str | None = None, gap: int = GAP):
         s = s.upper()
         if shadow:
             self.text(x + scale, y + scale, s, shadow, scale, None, gap)
+        if scale == 1:
+            rows = ["" for _ in range(GLYPH_H)]
+            for ch in s:
+                g = FONT.get(ch, FONT["?"])
+                for i in range(GLYPH_H):
+                    rows[i] += g[i] + " " * gap
+            self.sprite(x, y, rows, {"#": color})
+            return x + len(s) * (GLYPH_W + gap)
         cx = x
         for ch in s:
             g = FONT.get(ch, FONT["?"])
