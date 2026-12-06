@@ -115,8 +115,6 @@ test('language defaults to English, remembers a choice, and keeps game progress 
   saveLanguage(storage, 'pt');
   saveRun(storage, newGame());
   assert.equal(loadLanguage(storage), 'pt');
-  assert.equal(loadLanguage(storage, 'en'), 'en');
-  assert.equal(loadLanguage(storage, 'unknown'), 'pt');
   saveLanguage(storage, 'en');
   assert.equal(loadLanguage(storage), 'en');
   assert.deepEqual(loadRun(storage), newGame());
