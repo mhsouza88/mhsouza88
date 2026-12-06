@@ -27,7 +27,7 @@
   <a href="#certifications"><img src="assets/ui/nav-certifications.png" width="112" alt="Certifications"></a>
   <a href="#journey"><img src="assets/ui/nav-journey.png" width="112" alt="My Journey"></a>
   <a href="#contact"><img src="assets/ui/nav-contact.png" width="112" alt="Contact"></a>
-  <a href="#play"><img src="assets/ui/nav-play.png" width="112" alt="The Lost Commit — in development"></a>
+  <a href="#play"><img src="assets/ui/nav-play.png" width="112" alt="The Lost Commit"></a>
 </p>
 
 <p align="center">
@@ -163,7 +163,15 @@ Illustrated seals for the credentials listed below.
 
 ## The Lost Commit
 
-A browser adventure in development.
+A short browser mystery about a missing commit and a library that is forgetting its names.
+
+<p align="center">
+  <a href="https://mhsouza88.github.io/mhsouza88/game/" target="_blank" rel="noopener noreferrer"><img src="assets/ui/play-now.png" width="220" alt="Play The Lost Commit"></a>
+</p>
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
 
 <p align="center">
   <img src="assets/ui/farewell.webp" width="560" alt="Helena thanks you for following her journey.">

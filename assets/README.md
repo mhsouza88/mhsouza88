@@ -35,8 +35,9 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | `ui/byline-dark.png` | Cormorant Garamond (Google Fonts) | 947 × 142 | 16,941 | Professional byline for dark backgrounds |
 | `ui/byline-light.png` | Cormorant Garamond (Google Fonts) | 947 × 142 | 16,971 | Professional byline for light backgrounds |
 | `ui/nav-linkedin.png` | New custom artwork based on the approved button style | 480 × 154 | 78,916 | LinkedIn contact link |
+| `ui/play-now.png` | Original artwork in the approved navigation style | 480 × 161 | 86,466 | Link to the published game |
 
-Total encoded assets: 12,207,396 bytes.
+Total encoded assets: 12,293,862 bytes.
 
 The approved banner has four rounded corners with transparent cutouts. Navigation, divider, and Back to Top use transparent PNGs.
 
