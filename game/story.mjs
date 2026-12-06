@@ -17,6 +17,7 @@ export const translations = {
     noNotes: 'The journal is empty. Search the library for clues.',
     wrongOrder: 'The branches do not line up. Start again and check the timestamps in your notes.',
     partial: count => `Clues recorded: ${count} of 3.`,
+    revisitHint: 'Something may have changed in the grimoire. Take another look.',
     indexHint: 'At the foot of the page, a new entry has appeared where a line was blank.',
     beyondAlt: 'Helena opens her grimoire as doors and bookshelves hang among stars inside the library.',
     clues: {
@@ -112,6 +113,7 @@ export const translations = {
     noNotes: 'O diário está vazio. Procure pistas na biblioteca.',
     wrongOrder: 'As alterações não se encaixaram. Recomece e consulte os horários nas suas notas.',
     partial: count => `Pistas registradas: ${count} de 3.`,
+    revisitHint: 'Algo pode ter mudado no grimório. Vale examiná-lo de novo.',
     indexHint: 'No pé da página, apareceu uma entrada onde antes havia uma linha em branco.',
     beyondAlt: 'Helena abre o grimório enquanto portas e estantes pairam entre estrelas dentro da biblioteca.',
     clues: {

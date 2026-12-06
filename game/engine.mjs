@@ -46,7 +46,7 @@ export function advance(state, action) {
   if (action === 'investigate' || action === 'library') return { ...state, scene: 'library', feedback: null };
   if (locations.includes(action)) {
     const hiddenIndex = state.hiddenIndex || (action === 'grimoire' &&
-      locations.every(location => state.notes.includes(location)));
+      ['terminal', 'shelves'].every(location => state.notes.includes(location)));
     return { ...state, scene: action, notes: [...new Set([...state.notes, action])], hiddenIndex };
   }
   if (action === 'inspectIndex') return { ...state, scene: 'sealedIndex' };

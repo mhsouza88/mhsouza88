@@ -1,5 +1,6 @@
 import { actions, advance, newGame } from './engine.mjs';
 import { translations } from './story.mjs';
+import { loadRun, saveRun } from './progress.mjs';
 
 const $ = id => document.getElementById(id);
 const art = {
@@ -17,7 +18,12 @@ const regularTrack = './audio/the-unwritten-archive.mp3';
 const beyondTrack = './audio/the-index-beyond.mp3';
 let soundtrack = regularTrack;
 let audioFailed = false;
-let state = newGame();
+const storage = (() => {
+  try { return window.localStorage; }
+  catch { return null; }
+})();
+let state = loadRun(storage) ?? newGame();
+$('journal').parentElement.open = state.notes.length > 0;
 const requestedLanguage = new URLSearchParams(location.search).get('lang');
 let language = requestedLanguage === 'pt' || (!requestedLanguage && navigator.language.startsWith('pt')) ? 'pt' : 'en';
 const languageButtons = document.querySelectorAll('[data-language]');
@@ -99,7 +105,10 @@ function render(focus = false) {
   listText($('journal'), journal, 'p');
   $('sequence').hidden = state.scene !== 'puzzle' || !state.sequence.length;
   listText($('sequence'), state.sequence.map(event => copy.choices[event]), 'li');
-  const instructions = state.scene === 'library' ? copy.partial(state.notes.length) : '';
+  const progress = copy.partial(state.notes.length);
+  const instructions = state.scene === 'library'
+    ? (state.notes.length === 3 && !state.hiddenIndex ? `${progress} ${copy.revisitHint}` : progress)
+    : '';
   $('feedback').textContent = state.feedback ? copy[state.feedback] : instructions;
 
   const buttons = actions(state).map(action => {
@@ -109,7 +118,11 @@ function render(focus = false) {
     button.textContent = copy.choices[action];
     button.addEventListener('click', () => {
       const previousScene = state.scene;
+      const previousCount = state.notes.length;
       state = advance(state, action);
+      if (state.notes.length > previousCount) $('journal').parentElement.open = true;
+      if (action === 'restart') $('journal').parentElement.open = false;
+      saveRun(storage, state);
       render(previousScene !== state.scene);
     });
     return button;
@@ -127,6 +140,7 @@ for (const button of languageButtons) {
 }
 $('restart').addEventListener('click', () => {
   state = newGame();
+  saveRun(storage, state);
   $('journal').parentElement.open = false;
   render(true);
 });
