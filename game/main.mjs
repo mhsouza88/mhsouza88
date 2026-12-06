@@ -91,7 +91,17 @@ function render(focus = false) {
   renderAudio();
   $('journal-title').textContent = copy.journal;
   const artwork = $('scene-art');
-  artwork.src = isBeyond ? './art/the-index-beyond.webp' : `../assets/${art[state.scene] ?? defaultArt}`;
+  const artworkSource = isBeyond ? './art/the-index-beyond.webp' : `../assets/${art[state.scene] ?? defaultArt}`;
+  if (artwork.getAttribute('src') !== artworkSource) {
+    const frame = artwork.parentElement;
+    delete frame.dataset.reveal;
+    artwork.src = artworkSource;
+    if (isBeyond) {
+      void artwork.decode().then(() => {
+        if (artwork.getAttribute('src') === artworkSource) frame.dataset.reveal = 'true';
+      }).catch(() => {});
+    }
+  }
   artwork.alt = isBeyond ? copy.beyondAlt : '';
   $('location').textContent = locationName;
   $('scene-title').textContent = heading;

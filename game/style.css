@@ -65,6 +65,7 @@ button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
 .audio-status { color: var(--gold); }
 .audio-status:empty { display: none; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.scene-frame { position: relative; overflow: hidden; border-radius: .9rem .9rem 0 0; }
 .scene-art {
   display: block;
   width: 100%;
@@ -116,3 +117,32 @@ h1 { margin: .3rem 0 1rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, seri
 [data-theme="beyond"] .back-button { background: #192a32; }
 [data-theme="beyond"] button:hover,
 [data-theme="beyond"] .back-button:hover { background: #263c44; }
+
+/* One reveal effect. Keep reading surfaces and controls still. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme="beyond"] .scene-frame[data-reveal]::before,
+  [data-theme="beyond"] .scene-frame[data-reveal]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: url("./art/the-index-beyond.webp") center / contain no-repeat;
+    opacity: 0;
+    animation: archive-desync 900ms ease-out 1;
+  }
+  [data-theme="beyond"] .scene-frame[data-reveal]::before {
+    --shift: .65rem;
+    clip-path: inset(28% 0 62%);
+  }
+  [data-theme="beyond"] .scene-frame[data-reveal]::after {
+    --shift: -.45rem;
+    clip-path: inset(64% 0 27%);
+    animation-delay: 100ms;
+  }
+}
+@keyframes archive-desync {
+  0% { opacity: 0; transform: translateX(0); }
+  20% { opacity: .57; transform: translateX(var(--shift)); }
+  50% { opacity: .30; transform: translateX(calc(var(--shift) * -.4)); }
+  100% { opacity: 0; transform: translateX(0); }
+}
