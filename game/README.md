@@ -17,3 +17,7 @@ Run the game logic tests with Node.js:
 ```sh
 node --test game/engine.test.mjs
 ```
+
+## Rights and permissions
+
+The Lost Commit is available to play. For terms covering reuse of the code and creative materials, see [LICENSE.md](LICENSE.md).
