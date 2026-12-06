@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="assets/hero/hero-banner.png" width="100%" alt="Helena the Code Mage at her laptop in a violet library under a moonlit sky.">
+  <img src="assets/hero/helena-quest-banner.png" width="100%" alt="Helena the Code Mage at her laptop in a violet library under a moonlit sky.">
 </p>
 
 <h1 align="center">
