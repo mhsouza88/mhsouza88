@@ -22,8 +22,10 @@ All assets below are derived from owner-approved originals in the handover archi
 | `ui/nav-play.png` | `ui/navigation-sheet.png` | 224 × 179 | 77,883 | Play navigation |
 | `ui/nav-quests.png` | `ui/navigation-sheet.png` | 224 × 184 | 81,045 | Quests navigation |
 | `ui/nav-skills.png` | `ui/navigation-sheet.png` | 224 × 210 | 89,792 | Skills navigation |
+| `ui/profile-title-dark.png` | Cinzel (Google Fonts) | 803 × 185 | 16,847 | Profile title for dark backgrounds |
+| `ui/profile-title-light.png` | Cinzel (Google Fonts) | 803 × 185 | 16,917 | Profile title for light backgrounds |
 
-Total encoded assets: 6,368,913 bytes.
+Total encoded assets: 6,402,677 bytes.
 
 The approved banner has rounded upper corners and fades to transparent below the artwork. Navigation, divider, and Back to Top use transparent PNGs.
 

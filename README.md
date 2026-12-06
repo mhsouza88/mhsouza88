@@ -4,7 +4,13 @@
   <img src="assets/hero/hero-banner.png" width="100%" alt="Helena the Code Mage at her laptop in a violet library under a moonlit sky.">
 </p>
 
-<h1 align="center">Helena's Quest — The Developer's Codex</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/profile-title-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/profile-title-light.png">
+    <img src="assets/ui/profile-title-light.png" width="410" alt="Helena’s Quest — The Developer’s Codex">
+  </picture>
+</h1>
 
 <p align="center">
   <b>Maria Helena Souza</b><br>Fullstack Software Developer at IBM Brasil · Software Engineer
