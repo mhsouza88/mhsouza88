@@ -5,7 +5,7 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | Asset | Approved source in archive | Pixels | Bytes | Use |
 | --- | --- | ---: | ---: | --- |
 | `character/about-portrait.webp` | Owner-supplied About illustration, with localized hand correction | 1220 × 591 | 139,746 | About Me illustration |
-| `character/workstation.gif` | `character/helena-code-mage-github-watermark.gif` | 480 × 270 | 3,202,797 | Looping animation |
+| `character/workstation.gif` | `character/helena-code-mage-github-watermark.gif` | 800 × 450 | 8,199,870 | Looping animation |
 | `hero/hero-banner.png` | `hero/hero-banner.png` | 1280 × 640 | 1,282,481 | Title illustration |
 | `skills/skill-tree.webp` | `skills/skill-tree.png` | 1280 × 640 | 266,176 | Illustrated skills |
 | `ui/back-to-top.png` | `ui/back-to-top.png` | 560 × 230 | 162,226 | Top navigation button |
@@ -36,7 +36,7 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | `ui/byline-light.png` | Cormorant Garamond (Google Fonts) | 947 × 142 | 16,971 | Professional byline for light backgrounds |
 | `ui/nav-linkedin.png` | New custom artwork based on the approved button style | 480 × 154 | 78,916 | LinkedIn contact link |
 
-Total encoded assets: 7,586,996 bytes.
+Total encoded assets: 12,584,069 bytes.
 
 The approved banner has rounded upper corners and fades to transparent below the artwork. Navigation, divider, and Back to Top use transparent PNGs.
 

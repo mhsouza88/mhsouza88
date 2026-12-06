@@ -79,11 +79,11 @@ My background in International Relations informs how I think about users, langua
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/character/workstation.gif">
-    <img src="assets/character/workstation-still.png" width="100%" alt="Helena works at a laptop next to a crescent-moon mug and a sleeping cat.">
+    <img src="assets/character/workstation-still.png" width="800" alt="Helena works at a laptop next to a crescent-moon mug and a sleeping cat.">
   </picture>
 </p>
 
-**New Quests Coming Soon**
+<p align="center"><strong>New Quests Coming Soon</strong></p>
 
 <p align="center">
   <img src="assets/ui/divider.png" width="85%" alt="">
