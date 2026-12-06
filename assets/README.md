@@ -7,7 +7,7 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | `character/about-portrait.webp` | Owner-supplied About illustration, with localized hand correction | 1220 × 591 | 139,746 | About Me illustration |
 | `character/workstation.gif` | `character/helena-code-mage-github-watermark.gif` | 800 × 450 | 8,199,870 | Looping animation |
 | `hero/helena-quest-banner.png` | Owner-approved replacement banner | 1280 × 391 | 905,808 | Title illustration |
-| `skills/skill-tree.webp` | `skills/skill-tree.png` | 1280 × 640 | 266,176 | Illustrated skills |
+| `skills/skill-tree.webp` | `skills/skill-tree.png` | 1280 × 640 | 264,220 | Illustrated skills |
 | `ui/back-to-top.png` | `ui/back-to-top.png` | 560 × 230 | 162,226 | Top navigation button |
 | `ui/divider.png` | `ui/divider-source.png` | 1150 × 80 | 46,077 | Central code-symbol ornament only |
 | `ui/farewell.webp` | `ui/farewell.png` | 800 × 640 | 166,508 | Farewell illustration |
@@ -37,7 +37,7 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | `ui/nav-linkedin.png` | New custom artwork based on the approved button style | 480 × 154 | 78,916 | LinkedIn contact link |
 | `ui/play-now.png` | Original artwork in the approved navigation style | 480 × 161 | 86,466 | Link to the published game |
 
-Total encoded assets: 12,293,862 bytes.
+Total encoded assets: 12,291,906 bytes.
 
 The approved banner has four rounded corners with transparent cutouts. Navigation, divider, and Back to Top use transparent PNGs.
 
