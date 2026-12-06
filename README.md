@@ -1,27 +1,173 @@
-![Capa - Redes Sociais (1)](https://github.com/user-attachments/assets/b79af2ae-9eee-450a-8af1-0305a39917d9)
-
-
----
-
-<p align="justify">
-  Oi, eu sou a Maria Helena 🌟! Sou desenvolvedora fullstack e atualmente sou estagiária em Engenharia de Software na <a href="https://www.ibm.com/br-pt" target="_blank">IBM</a>. Também sou Embaixadora na <a href="https://ada.tech/" target="_blank">Ada Tech</a>. Sou formada em Relações Internacionais e atualmente faço bacharelado e MBA em Engenharia de Software também! 
-
-  Minhas habilidades Front-end abrangem TypeScript, React.js (incluindo React Hooks, Styled-Components, ContextAPI), Angular, Next.js, bem como conhecimentos em design com Figma, Material UI, Tailwind e Bootstrap. Além disso, estou familiarizada com ferramentas de versionamento de código, como o Git. No lado Back-end, tenho conhecimento em tecnologias como Java com Springboot, Node.js, gerenciamento de dados com MySQL, desenvolvimento de APIs REST, entre outros. Também tenho conhecimentos em Cloud, como Azure, Oracle Cloud e AWS.
-  </p>
-
-<img align="right" src="https://user-images.githubusercontent.com/88038506/140075269-10415727-613b-40d6-9d6b-749ba8df8634.gif">
-
-- 💬ㅤI can speak <strong>English</strong>.
-- 🌱ㅤEstou aprendendo <strong>Springboot e AWS</strong>.
-- 🔭ㅤGostaria de participar de <strong>projetos voluntários</strong>.
-- 📫ㅤFale comigo através do <a href="https://www.linkedin.com/in/mhsouza88" target="_blank"><strong>LinkedIn</strong></a>.
-- 🎖ㅤCertificações: AZ-900 (Microsoft), 1Z0-1085-23 e 1Z0-1122-23 (Oracle).
-- 🎲ㅤFato aleatório: gosto muito de animes, mangás e jogos.
-
----
+<a name="top"></a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhsouza88&hide_progress=true&theme=dracula" />  
-  <br/>
-<img src="https://github-readme-stats.vercel.app/api?username=mhsouza88&show_icons=true&theme=dracula">
+  <img src="assets/hero/hero-banner.png" width="100%" alt="Helena the Code Mage at her laptop in a violet library under a moonlit sky.">
+</p>
+
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/profile-title-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/profile-title-light.png">
+    <img src="assets/ui/profile-title-light.png" width="410" alt="Helena’s Quest — The Developer’s Codex">
+  </picture>
+</h1>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/byline-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/byline-light.png">
+    <img src="assets/ui/byline-light.png" width="522" alt="Maria Helena Souza — Fullstack Software Developer at IBM Brasil · Software Engineer">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="#about"><img src="assets/ui/nav-about.png" width="112" alt="About Me"></a>
+  <a href="#skills"><img src="assets/ui/nav-skills.png" width="112" alt="Skill Tree"></a>
+  <a href="#quests"><img src="assets/ui/nav-quests.png" width="112" alt="Quest Log"></a>
+  <a href="#certifications"><img src="assets/ui/nav-certifications.png" width="112" alt="Certifications"></a>
+  <a href="#journey"><img src="assets/ui/nav-journey.png" width="112" alt="My Journey"></a>
+  <a href="#contact"><img src="assets/ui/nav-contact.png" width="112" alt="Contact"></a>
+  <a href="#play"><img src="assets/ui/nav-play.png" width="112" alt="The Lost Commit — in development"></a>
+</p>
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="about"></a>
+
+## About Me
+
+<p align="center">
+  <img src="assets/character/about-portrait.webp" width="610" alt="Helena casts a glowing code sigil above an open grimoire.">
+</p>
+
+I build full-stack web applications at IBM Brasil, with banking experience and work through the IBM Impact Accelerator. My work on international projects includes internationalization, API integration, and automated testing.
+
+My background in International Relations informs how I think about users, languages, and the contexts in which software is used. I’m currently exploring agentic AI and cloud platforms.
+
+**Languages** · Portuguese (native) · English (advanced)
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="skills"></a>
+
+## Skill Tree
+
+<p align="center">
+  <img src="assets/skills/skill-tree.webp" width="100%" alt="Illustrated skill tree branching from an open book into engineering disciplines.">
+</p>
+
+| Area | Skills |
+| --- | --- |
+| Frontend | React, Angular, TypeScript, JavaScript, HTML, CSS |
+| Backend and data | Node.js, Django, Python, REST APIs, PostgreSQL |
+| Testing and quality | Vitest, React Testing Library, ServiceNow ATF |
+| Collaboration and internationalization | Git, GitHub, i18n |
+| Current studies | Agentic AI and cloud platforms |
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="quests"></a>
+
+## Quest Log
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/character/workstation.gif">
+    <img src="assets/character/workstation-still.png" width="800" alt="Helena works at a laptop next to a crescent-moon mug and a sleeping cat.">
+  </picture>
+</p>
+
+<p align="center"><strong>New Quests Coming Soon</strong></p>
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="certifications"></a>
+
+## Certifications
+
+<p align="center">
+  <img src="assets/seals/azure-fundamentals.png" width="92" alt="">
+  <img src="assets/seals/oci-foundations.png" width="92" alt="">
+  <img src="assets/seals/oracle-data-platform.png" width="92" alt="">
+  <img src="assets/seals/agentic-ai-foundations.png" width="92" alt="">
+</p>
+
+Illustrated seals for the credentials listed below.
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- Oracle Data Platform 2025 Certified Foundations Associate
+- Oracle Agentic AI Foundations Associate
+
+**Learning topics** · OCI AI, Gemini agent development and deployment, watsonx, OpenAI fundamentals, and ChatGPT.
+
+<p align="center">
+  <img src="assets/seals/oci-ai-foundations.png" width="92" alt="">
+  <img src="assets/seals/gemini-agent-development.png" width="92" alt="">
+  <img src="assets/seals/gemini-deployment.png" width="92" alt="">
+  <img src="assets/seals/watsonx-technical-essentials.png" width="92" alt="">
+  <img src="assets/seals/openai-foundational-knowledge.png" width="92" alt="">
+  <img src="assets/seals/chatgpt-solutions-practitioner.png" width="92" alt="">
+</p>
+
+**Next quest** · Claude Certified Associate – Foundations (planned for 2027).
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="journey"></a>
+
+## My Journey
+
+<p align="center">
+  <img src="assets/ui/journey-map.webp" width="100%" alt="Illustrated journey map in English. The milestones are listed below.">
+</p>
+
+- **Education.** International Relations (UFRRJ), Japanese and Portuguese Language Studies (Cruzeiro do Sul), Software Engineering (Cruzeiro do Sul, completed in 2026), and an MBA in Software Engineering (UTFPR, completed in 2025).
+- **Early experience.** UNDP / UN in Brasília, Ada Tech ambassador, and English-to-Portuguese translation for the *Clea* game series.
+- **KPMG Brasil.** Technical Assistant I, II & III, working with ServiceNow QA, ATF, and CMDB.
+- **IBM Brasil.** Fullstack Software Developer, with banking experience and work through the IBM Impact Accelerator.
+- **Continued learning.** In 2026, I logged over 260 hours of training and earned more than 25 badges. I plan to pursue postgraduate studies in AI in 2027.
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="contact"></a>
+
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mhsouza88/"><img src="assets/ui/nav-linkedin.png" width="220" alt="Connect with Maria Helena Souza on LinkedIn"></a>
+</p>
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<a name="play"></a>
+
+## The Lost Commit
+
+A browser adventure in development.
+
+<p align="center">
+  <img src="assets/ui/farewell.webp" width="560" alt="Helena thanks you for following her journey.">
+</p>
+
+<p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<p align="center">
+  <a href="#top"><img src="assets/ui/back-to-top.png" width="220" alt="Back to top"></a>
 </p>
