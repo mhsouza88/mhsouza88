@@ -163,7 +163,7 @@ Illustrated seals for the credentials listed below.
 
 ## The Lost Commit
 
-A browser adventure in development.
+A short browser mystery about a missing commit and a library that is forgetting its names. [Game source and local play instructions](game/README.md).
 
 <p align="center">
   <img src="assets/ui/farewell.webp" width="560" alt="Helena thanks you for following her journey.">

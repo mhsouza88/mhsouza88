@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#131024">
+  <title>The Lost Commit | Helena’s Quest</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.mjs"></script>
+</head>
+<body>
+  <header class="toolbar">
+    <a id="profile" href="https://github.com/mhsouza88/mhsouza88">Helena’s Quest</a>
+    <div class="settings">
+      <label for="language" id="language-label">Language</label>
+      <select id="language">
+        <option value="en" lang="en">English</option>
+        <option value="pt" lang="pt-BR">Português</option>
+      </select>
+      <button id="restart" type="button">Restart</button>
+    </div>
+  </header>
+  <main>
+    <img id="scene-art" class="scene-art" alt="" width="1280" height="391" src="../assets/hero/helena-quest-banner.png">
+    <section class="scene" aria-labelledby="scene-title">
+      <p class="location" id="location"></p>
+      <h1 id="scene-title" tabindex="-1">The Lost Commit</h1>
+      <div id="story"></div>
+      <ol id="sequence" hidden></ol>
+      <p id="feedback" role="status"></p>
+      <div id="choices" class="choices"></div>
+      <noscript><p>This story requires JavaScript. / Esta história precisa de JavaScript.</p></noscript>
+    </section>
+    <details class="journal">
+      <summary id="journal-title">Investigation notes</summary>
+      <div id="journal"></div>
+    </details>
+  </main>
+</body>
+</html>
