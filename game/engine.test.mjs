@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { actions, advance, events, locations, newGame } from './engine.mjs';
 import { translations } from './story.mjs';
-import { loadRun, saveRun } from './progress.mjs';
+import { loadLanguage, loadRun, saveLanguage, saveRun } from './progress.mjs';
 
 const start = () => advance(newGame(), 'investigate');
 const discover = state => locations.reduce((current, location) =>
@@ -103,4 +103,22 @@ test('progress survives a reload and a restart replaces the saved run', () => {
   assert.equal(loadRun(storage), null);
   assert.equal(loadRun(null), null);
   assert.doesNotThrow(() => saveRun(null, newGame()));
+});
+
+test('language defaults to English, remembers a choice, and keeps game progress separate', () => {
+  const values = new Map();
+  const storage = {
+    getItem: key => values.get(key),
+    setItem: (key, value) => values.set(key, value),
+  };
+  assert.equal(loadLanguage(storage), 'en');
+  saveLanguage(storage, 'pt');
+  saveRun(storage, newGame());
+  assert.equal(loadLanguage(storage), 'pt');
+  assert.equal(loadLanguage(storage, 'en'), 'en');
+  assert.equal(loadLanguage(storage, 'unknown'), 'pt');
+  saveLanguage(storage, 'en');
+  assert.equal(loadLanguage(storage), 'en');
+  assert.deepEqual(loadRun(storage), newGame());
+  assert.equal(loadLanguage(null), 'en');
 });

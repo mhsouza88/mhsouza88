@@ -26,3 +26,26 @@ export function saveRun(storage, state) {
     // Play continues in memory if browser storage is unavailable.
   }
 }
+
+const languageKey = 'helenas-quest:lost-commit:language';
+const isLanguage = value => value === 'en' || value === 'pt';
+
+export function loadLanguage(storage, requestedLanguage) {
+  if (isLanguage(requestedLanguage)) return requestedLanguage;
+  try {
+    const saved = storage?.getItem(languageKey);
+    if (isLanguage(saved)) return saved;
+  } catch {
+    // A blocked storage API does not prevent play.
+  }
+  return 'en';
+}
+
+export function saveLanguage(storage, language) {
+  if (!isLanguage(language)) return;
+  try {
+    storage?.setItem(languageKey, language);
+  } catch {
+    // The selected language still applies to the current page.
+  }
+}
