@@ -28,7 +28,8 @@ function listText(element, values, tag) {
 
 function renderAudio() {
   const copy = translations[language];
-  $('sound').textContent = copy.music;
+  $('sound').setAttribute('aria-label', copy.music);
+  $('sound').title = ambience.paused ? copy.playMusic : copy.muteMusic;
   $('sound').setAttribute('aria-pressed', String(!ambience.paused));
   $('audio-status').textContent = audioFailed ? copy.audioError : '';
 }
@@ -54,6 +55,7 @@ function render(focus = false) {
   const previousChoice = document.activeElement?.dataset.choice;
   document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
   $('language-label').textContent = copy.language;
+  $('back-label').textContent = copy.back;
   $('restart').textContent = copy.restart;
   renderAudio();
   $('journal-title').textContent = copy.journal;
@@ -61,6 +63,9 @@ function render(focus = false) {
   $('location').textContent = locationName;
   $('scene-title').textContent = heading;
   listText($('story'), paragraphs, 'p');
+  $('rules').hidden = state.scene !== 'intro';
+  $('rules-title').textContent = copy.rulesTitle;
+  listText($('rules-list'), copy.rules, 'li');
 
   const journal = state.notes.length ? state.notes.map(note => copy.clues[note]) : [copy.noNotes];
   listText($('journal'), journal, 'p');

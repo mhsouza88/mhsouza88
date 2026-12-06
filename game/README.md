@@ -10,7 +10,7 @@ python3 -m http.server 8080
 
 Open [the English game](http://localhost:8080/game/?lang=en) or [the Brazilian Portuguese game](http://localhost:8080/game/?lang=pt). The language menu keeps the current run. The scene illustrations reuse the profile’s approved still images.
 
-The original ambient track, “The Unwritten Archive,” is optional. Use the **Ambient music** button to start or pause it. It loops while you play and starts in silence by default.
+The original ambient track, “The Unwritten Archive,” is optional. Use the **speaker icon** to start or pause it. It loops while you play and starts in silence by default.
 
 Run the game logic tests with Node.js:
 
