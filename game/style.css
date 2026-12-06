@@ -118,7 +118,7 @@ h1 { margin: .3rem 0 1rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, seri
 [data-theme="beyond"] button:hover,
 [data-theme="beyond"] .back-button:hover { background: #263c44; }
 
-/* One reveal effect. Keep reading surfaces and controls still. */
+/* Each 15-second cycle distorts only the illustration for its first 900 ms. */
 @media (prefers-reduced-motion: no-preference) {
   [data-theme="beyond"] .scene-frame[data-reveal]::before,
   [data-theme="beyond"] .scene-frame[data-reveal]::after {
@@ -128,7 +128,7 @@ h1 { margin: .3rem 0 1rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, seri
     pointer-events: none;
     background: url("./art/the-index-beyond.webp") center / contain no-repeat;
     opacity: 0;
-    animation: archive-desync 900ms ease-out 1;
+    animation: archive-desync 15s ease-out infinite;
   }
   [data-theme="beyond"] .scene-frame[data-reveal]::before {
     --shift: .65rem;
@@ -142,7 +142,7 @@ h1 { margin: .3rem 0 1rem; font: 700 clamp(1.8rem, 5vw, 3rem)/1.15 Georgia, seri
 }
 @keyframes archive-desync {
   0% { opacity: 0; transform: translateX(0); }
-  20% { opacity: .57; transform: translateX(var(--shift)); }
-  50% { opacity: .30; transform: translateX(calc(var(--shift) * -.4)); }
-  100% { opacity: 0; transform: translateX(0); }
+  1.2% { opacity: .57; transform: translateX(var(--shift)); }
+  3% { opacity: .30; transform: translateX(calc(var(--shift) * -.4)); }
+  6%, 100% { opacity: 0; transform: translateX(0); }
 }
