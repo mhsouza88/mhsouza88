@@ -33,7 +33,7 @@ TWINKLE = (
 )
 
 # ---------------------------------------------------------------- dividers
-ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII"]
+ROMAN = ["I", "II", "III", "IV", "V", "VI"]
 
 
 def divider(numeral: str | None, name: str):
