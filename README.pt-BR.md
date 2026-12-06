@@ -41,7 +41,7 @@ Antes da tecnologia, estudei **Relações Internacionais**, e uso isso até hoje
 | **Especialização** | Desenvolvimento web full stack |
 | **Foco** | Aplicações centradas no usuário |
 | **Missão atual** | IA agêntica e nuvem |
-| **Idiomas** | Português (nativo) · Inglês · Japonês (nível N5) |
+| **Idiomas** | Português (nativo) · Inglês (avançado) · Formação acadêmica em japonês |
 
 
 <p align="center"><img src="assets/ui/divider-2.svg" width="100%" alt=""></p>
@@ -57,8 +57,8 @@ Sem porcentagens nem estrelas. **Na prática** significa usado no trabalho ou em
 | Escola | Na prática | Certificação ou estudo |
 |---|---|---|
 | **Frontend** | React, Angular, TypeScript, JavaScript, HTML, CSS, Styled Components, Angular Material, Material UI, Bootstrap | Next.js, Tailwind CSS |
-| **Backend** | Node.js, Django, Python, APIs REST, MySQL, SQLite | Java com Spring Boot |
-| **Testes e qualidade** | Git e GitHub | |
+| **Backend** | Node.js, Django, Python, APIs REST, PostgreSQL, MySQL, SQLite | Java com Spring Boot |
+| **Testes e qualidade** | Vitest, React Testing Library, ServiceNow ATF, Git e GitHub | |
 | **Nuvem e DevOps** | Deploys no Netlify e no Surge | Microsoft Azure (AZ-900), Oracle Cloud Infrastructure, Oracle Data Platform, AWS |
 | **IA e tecnologias emergentes** | | Desenvolvimento e implantação de agentes com Gemini Enterprise (Google), IA agêntica da Oracle |
 | **Design e acessibilidade** | Figma, layouts responsivos, Material Design | |
@@ -71,7 +71,7 @@ Sem porcentagens nem estrelas. **Na prática** significa usado no trabalho ou em
   <img src="assets/character/workstation.svg" width="100%" alt="Cena animada: Helena trabalha em um notebook com o símbolo &lt;/&gt; em uma biblioteca iluminada de violeta, à noite. A luz da tela reflete de leve em seu rosto enquanto ela pisca, o vapor sobe de uma caneca com lua crescente, a lamparina pendurada tremula, as estrelas piscam na janela em arco e um gato preto dorme ao lado dela, mexendo uma orelha.">
 </p>
 
-Estes são projetos públicos do meu GitHub pessoal. O meu trabalho na IBM não é público, por isso não aparece aqui.
+Estes são projetos públicos do meu GitHub pessoal. Minha experiência profissional inclui colaboração internacional, internacionalização, integração de APIs e testes automatizados. Códigos confidenciais de clientes e detalhes internos de projetos não são apresentados aqui.
 
 <a href="https://github.com/mhsouza88/paraiso-dos-cupcakes"><img src="assets/quests/paraiso-dos-cupcakes.svg" width="100%" alt="Missão I: Paraíso dos Cupcakes, projeto acadêmico, 2025"></a>
 
@@ -129,10 +129,10 @@ Estes são projetos públicos do meu GitHub pessoal. O meu trabalho na IBM não 
 
 ### Formação
 
-- **Engenharia de Software**, bacharelado, Universidade Cruzeiro do Sul
-- **MBA**, Universidade Tecnológica Federal do Paraná (UTFPR)
+- **Engenharia de Software**, bacharelado, Universidade Cruzeiro do Sul (concluído em 2026)
+- **MBA em Engenharia de Software**, Universidade Tecnológica Federal do Paraná (UTFPR), concluído em 2025
 - **Relações Internacionais**, bacharelado, Universidade Federal Rural do Rio de Janeiro (UFRRJ)
-- **Estudos Japoneses**, Universidade Cruzeiro do Sul (nível N5)
+- **Letras — Japonês**, graduação concluída
 
 <p align="center"><img src="assets/ui/divider-5.svg" width="100%" alt=""></p>
 
