@@ -86,6 +86,8 @@ function render(focus = false) {
     button.setAttribute('aria-pressed', String(button.dataset.language === language));
   }
   $('back-label').textContent = copy.back;
+  $('copyright').textContent = copy.copyright;
+  $('developed-by').textContent = copy.developedBy;
   $('restart').setAttribute('aria-label', copy.restart);
   $('restart').title = copy.restart;
   renderAudio();

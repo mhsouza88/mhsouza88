@@ -1,6 +1,8 @@
 export const translations = {
   en: {
     language: 'Language',
+    copyright: '© 2026 All rights reserved.',
+    developedBy: 'Developed by',
     back: 'Go back',
     playMusic: 'Play ambient music',
     muteMusic: 'Mute ambient music',
@@ -8,7 +10,7 @@ export const translations = {
     rules: [
       'Choose where to investigate. Clues are saved in your investigation notes.',
       'Find all three clues to unlock the reconstruction puzzle. You can also restore the stable copy sooner.',
-      'Play at your own pace. Your choices determine what the library remembers.',
+      'Play at your own pace. Your choices determine what the library remembers. There are 2 possible endings + 1 secret ending.',
     ],
     restart: 'Restart',
     music: 'Ambient music',
@@ -97,6 +99,8 @@ export const translations = {
   },
   pt: {
     language: 'Idioma',
+    copyright: '© 2026 Todos os direitos reservados.',
+    developedBy: 'Desenvolvido por',
     back: 'Voltar',
     playMusic: 'Tocar música ambiente',
     muteMusic: 'Silenciar música ambiente',
@@ -104,7 +108,7 @@ export const translations = {
     rules: [
       'Escolha onde investigar. As pistas ficam nas notas da investigação.',
       'Encontre as três pistas para liberar o enigma. Você também pode restaurar a versão estável antes disso.',
-      'Jogue no seu ritmo. Suas escolhas determinam o que a biblioteca vai lembrar.',
+      'Jogue no seu ritmo. Suas escolhas determinam o que a biblioteca vai lembrar. São 2 possíveis finais + 1 final secreto.',
     ],
     restart: 'Reiniciar',
     music: 'Música ambiente',
