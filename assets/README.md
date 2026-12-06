@@ -7,23 +7,25 @@ All assets below are derived from owner-approved originals in the handover archi
 | `character/about-portrait.webp` | `character/about-me-source.png` | 520 × 660 | 113,692 | Character-only crop |
 | `character/workstation.gif` | `character/helena-code-mage-github-watermark.gif` | 480 × 270 | 3,202,797 | Static frame and looping animation |
 | `character/workstation.webp` | `character/helena-code-mage-github-watermark.gif` | 800 × 450 | 88,120 | Static frame and looping animation |
-| `hero/hero-banner.webp` | `hero/hero-banner.png` | 1280 × 640 | 158,984 | Title illustration |
+| `hero/hero-banner.png` | `hero/hero-banner.png` | 1280 × 640 | 1,282,481 | Title illustration |
 | `seals/azure-fundamentals.webp` | `seals/certifications.png` | 184 × 223 | 11,554 | Illustrative Azure seal crop |
 | `seals/oracle-data-platform.webp` | `seals/certifications.png` | 193 × 223 | 12,910 | Illustrative Oracle seal crop |
 | `skills/skill-tree.webp` | `skills/skill-tree.png` | 1280 × 640 | 267,110 | Illustrated skills |
-| `ui/back-to-top.webp` | `ui/back-to-top.png` | 440 × 203 | 20,344 | Top navigation button |
-| `ui/divider.webp` | `ui/divider-source.png` | 1100 × 70 | 9,458 | Central code-symbol ornament only |
+| `ui/back-to-top.png` | `ui/back-to-top.png` | 560 × 230 | 162,226 | Top navigation button |
+| `ui/divider.png` | `ui/divider-source.png` | 1150 × 80 | 46,077 | Central code-symbol ornament only |
 | `ui/farewell.webp` | `ui/farewell.png` | 800 × 640 | 166,508 | Farewell illustration |
 | `ui/journey-map.webp` | `ui/journey-map.png` | 1774 × 887 | 461,894 | Approved journey map |
-| `ui/nav-about.webp` | `ui/navigation-sheet.png` | 280 × 256 | 21,318 | About navigation |
-| `ui/nav-certifications.webp` | `ui/navigation-sheet.png` | 280 × 266 | 23,412 | Certifications navigation |
-| `ui/nav-contact.webp` | `ui/navigation-sheet.png` | 280 × 234 | 20,890 | Contact navigation |
-| `ui/nav-journey.webp` | `ui/navigation-sheet.png` | 280 × 215 | 23,342 | Journey navigation |
-| `ui/nav-play.webp` | `ui/navigation-sheet.png` | 280 × 222 | 21,810 | Play navigation |
-| `ui/nav-quests.webp` | `ui/navigation-sheet.png` | 280 × 261 | 25,062 | Quests navigation |
-| `ui/nav-skills.webp` | `ui/navigation-sheet.png` | 280 × 266 | 25,904 | Skills navigation |
+| `ui/nav-about.png` | `ui/navigation-sheet.png` | 224 × 202 | 75,571 | About navigation |
+| `ui/nav-certifications.png` | `ui/navigation-sheet.png` | 224 × 195 | 81,422 | Certifications navigation |
+| `ui/nav-contact.png` | `ui/navigation-sheet.png` | 224 × 173 | 73,236 | Contact navigation |
+| `ui/nav-journey.png` | `ui/navigation-sheet.png` | 224 × 171 | 74,595 | Journey navigation |
+| `ui/nav-play.png` | `ui/navigation-sheet.png` | 224 × 179 | 77,883 | Play navigation |
+| `ui/nav-quests.png` | `ui/navigation-sheet.png` | 224 × 184 | 81,045 | Quests navigation |
+| `ui/nav-skills.png` | `ui/navigation-sheet.png` | 224 × 210 | 89,792 | Skills navigation |
 
-Total encoded assets: 4,675,109 bytes.
+Total encoded assets: 6,368,913 bytes.
+
+The approved banner has rounded upper corners and fades to transparent below the artwork. Navigation, divider, and Back to Top use transparent PNGs.
 
 ## Pending professional verification
 

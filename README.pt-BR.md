@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="assets/hero/hero-banner.webp" width="100%" alt="Helena, a Maga do Código, em seu notebook numa biblioteca violeta ao luar.">
+  <img src="assets/hero/hero-banner.png" width="100%" alt="Helena, a Maga do Código, em seu notebook numa biblioteca violeta ao luar.">
 </p>
 
 <h1 align="center">Helena's Quest — The Developer's Codex</h1>
@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="#about"><img src="assets/ui/nav-about.webp" width="112" alt="Sobre mim"></a>
-  <a href="#skills"><img src="assets/ui/nav-skills.webp" width="112" alt="Árvore de habilidades"></a>
-  <a href="#quests"><img src="assets/ui/nav-quests.webp" width="112" alt="Diário de missões"></a>
-  <a href="#certifications"><img src="assets/ui/nav-certifications.webp" width="112" alt="Certificações"></a>
-  <a href="#journey"><img src="assets/ui/nav-journey.webp" width="112" alt="Minha jornada"></a>
-  <a href="#contact"><img src="assets/ui/nav-contact.webp" width="112" alt="Contato"></a>
-  <a href="#play"><img src="assets/ui/nav-play.webp" width="112" alt="The Lost Commit — em desenvolvimento"></a>
+  <a href="#about"><img src="assets/ui/nav-about.png" width="112" alt="Sobre mim"></a>
+  <a href="#skills"><img src="assets/ui/nav-skills.png" width="112" alt="Árvore de habilidades"></a>
+  <a href="#quests"><img src="assets/ui/nav-quests.png" width="112" alt="Diário de missões"></a>
+  <a href="#certifications"><img src="assets/ui/nav-certifications.png" width="112" alt="Certificações"></a>
+  <a href="#journey"><img src="assets/ui/nav-journey.png" width="112" alt="Minha jornada"></a>
+  <a href="#contact"><img src="assets/ui/nav-contact.png" width="112" alt="Contato"></a>
+  <a href="#play"><img src="assets/ui/nav-play.png" width="112" alt="The Lost Commit — em desenvolvimento"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="about"></a>
@@ -47,7 +47,7 @@ Minha formação em Relações Internacionais influencia como penso sobre os usu
 **Idiomas** · Português (nativo) · Inglês (avançado)
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="skills"></a>
@@ -67,7 +67,7 @@ Minha formação em Relações Internacionais influencia como penso sobre os usu
 | Estudos atuais | IA agêntica e plataformas de nuvem |
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="quests"></a>
@@ -83,7 +83,7 @@ Minha formação em Relações Internacionais influencia como penso sobre os usu
 **Novas missões em breve**
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="certifications"></a>
@@ -104,7 +104,7 @@ Selos ilustrativos do Códice.
 **Próxima missão** · Claude Certified Associate – Foundations (planejada para 2027).
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="journey"></a>
@@ -122,7 +122,7 @@ Selos ilustrativos do Códice.
 - **Aprendizado contínuo.** Em 2026, registrei mais de 260 horas de treinamento e conquistei mais de 25 badges. Pretendo cursar uma pós-graduação em IA em 2027.
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="contact"></a>
@@ -132,7 +132,7 @@ Selos ilustrativos do Códice.
 Entre em contato pelo [LinkedIn](https://www.linkedin.com/in/mhsouza88/).
 
 <p align="center">
-  <img src="assets/ui/divider.webp" width="85%" alt="">
+  <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
 <a name="play"></a>
@@ -146,7 +146,7 @@ Uma aventura para navegador em desenvolvimento.
 </p>
 
 <p align="center">
-  <a href="#top"><img src="assets/ui/back-to-top.webp" width="220" alt="Voltar ao topo"></a>
+  <a href="#top"><img src="assets/ui/back-to-top.png" width="220" alt="Voltar ao topo"></a>
   <br>
   <a href="#top">Voltar ao topo</a>
 </p>
