@@ -60,13 +60,18 @@ My background in International Relations informs how I think about users, langua
   <img src="assets/skills/skill-tree.webp" width="100%" alt="Illustrated skill tree branching from an open book into engineering disciplines.">
 </p>
 
-| Area | Skills |
-| --- | --- |
-| Frontend | React, Angular, TypeScript, JavaScript, HTML, CSS |
-| Backend and data | Node.js, Django, Python, REST APIs, PostgreSQL |
-| Testing and quality | Vitest, React Testing Library, ServiceNow ATF |
-| Collaboration and internationalization | Git, GitHub, i18n |
-| Current studies | Agentic AI and cloud platforms |
+<table align="center">
+  <thead>
+    <tr><th scope="col">Area</th><th scope="col">Skills</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Frontend</td><td>React, Angular, TypeScript, JavaScript, HTML, CSS</td></tr>
+    <tr><td>Backend and data</td><td>Node.js, Django, Python, REST APIs, PostgreSQL</td></tr>
+    <tr><td>Testing and quality</td><td>Vitest, React Testing Library, ServiceNow ATF</td></tr>
+    <tr><td>Collaboration and internationalization</td><td>Git, GitHub, i18n</td></tr>
+    <tr><td>Current studies</td><td>Agentic AI and cloud platforms</td></tr>
+  </tbody>
+</table>
 
 <p align="center">
   <img src="assets/ui/divider.png" width="85%" alt="">
