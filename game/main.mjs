@@ -11,6 +11,8 @@ const art = {
   remembered: 'character/workstation-still.png',
 };
 const defaultArt = 'hero/helena-quest-banner.png';
+const ambience = $('ambience');
+let audioFailed = false;
 let state = newGame();
 const requestedLanguage = new URLSearchParams(location.search).get('lang');
 let language = requestedLanguage === 'pt' || (!requestedLanguage && navigator.language.startsWith('pt')) ? 'pt' : 'en';
@@ -24,6 +26,28 @@ function listText(element, values, tag) {
   }));
 }
 
+function renderAudio() {
+  const copy = translations[language];
+  $('sound').textContent = copy.music;
+  $('sound').setAttribute('aria-pressed', String(!ambience.paused));
+  $('audio-status').textContent = audioFailed ? copy.audioError : '';
+}
+
+$('sound').addEventListener('click', async () => {
+  audioFailed = false;
+  if (ambience.paused) {
+    try {
+      await ambience.play();
+    } catch (error) {
+      audioFailed = error.name !== 'AbortError';
+    }
+  } else {
+    ambience.pause();
+  }
+  renderAudio();
+});
+for (const event of ['play', 'pause']) ambience.addEventListener(event, renderAudio);
+
 function render(focus = false) {
   const copy = translations[language];
   const [locationName, heading, paragraphs] = copy.scenes[state.scene];
@@ -31,6 +55,7 @@ function render(focus = false) {
   document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
   $('language-label').textContent = copy.language;
   $('restart').textContent = copy.restart;
+  renderAudio();
   $('journal-title').textContent = copy.journal;
   $('scene-art').src = `../assets/${art[state.scene] ?? defaultArt}`;
   $('location').textContent = locationName;

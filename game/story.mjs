@@ -2,6 +2,8 @@ export const translations = {
   en: {
     language: 'Language',
     restart: 'Restart',
+    music: 'Ambient music',
+    audioError: 'The music could not start. Press Ambient music to try again.',
     journal: 'Investigation notes',
     noNotes: 'The journal is empty. Search the library for clues.',
     wrongOrder: 'The branches do not line up. Start again and check the timestamps in your notes.',
@@ -68,6 +70,8 @@ export const translations = {
   pt: {
     language: 'Idioma',
     restart: 'Reiniciar',
+    music: 'Música ambiente',
+    audioError: 'A música não pôde começar. Pressione Música ambiente para tentar novamente.',
     journal: 'Notas da investigação',
     noNotes: 'O diário está vazio. Procure pistas na biblioteca.',
     wrongOrder: 'As alterações não se encaixaram. Recomece e consulte os horários nas suas notas.',

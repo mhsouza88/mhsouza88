@@ -18,9 +18,12 @@
         <option value="en" lang="en">English</option>
         <option value="pt" lang="pt-BR">Português</option>
       </select>
+      <button id="sound" type="button" aria-pressed="false">Ambient music</button>
       <button id="restart" type="button">Restart</button>
     </div>
   </header>
+  <audio id="ambience" loop preload="none" src="./audio/the-unwritten-archive.mp3"></audio>
+  <p id="audio-status" role="status" class="audio-status"></p>
   <main>
     <img id="scene-art" class="scene-art" alt="" width="1280" height="391" src="../assets/hero/helena-quest-banner.png">
     <section class="scene" aria-labelledby="scene-title">
