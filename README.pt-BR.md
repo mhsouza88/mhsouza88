@@ -68,7 +68,7 @@ Sem porcentagens nem estrelas. **Na prática** significa usado no trabalho ou em
 ## Diário de missões
 
 <p align="center">
-  <img src="assets/character/workstation.svg" width="100%" alt="Helena, vista de costas, trabalhando em uma mesa sob uma tela de cristal flutuante cheia de código, com uma luminária de globo, uma vela, uma planta e uma pilha de livros.">
+  <img src="assets/character/workstation.svg" width="100%" alt="Cena animada: Helena trabalha em um notebook com o símbolo &lt;/&gt; em uma biblioteca iluminada de violeta, à noite. A luz da tela reflete de leve em seu rosto enquanto ela pisca, o vapor sobe de uma caneca com lua crescente, a lamparina pendurada tremula, as estrelas piscam na janela em arco e um gato preto dorme ao lado dela, mexendo uma orelha.">
 </p>
 
 Estes são projetos públicos do meu GitHub pessoal. O meu trabalho na IBM não é público, por isso não aparece aqui.

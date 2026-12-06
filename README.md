@@ -81,7 +81,7 @@ No percentages or star ratings. **Practised** means used in my work or public pr
 ## Quest log
 
 <p align="center">
-  <img src="assets/character/workstation.svg" width="100%" alt="Helena, seen from behind, working at a desk under a floating crystal screen full of code, with an orb lamp, a candle, a plant and a stack of books.">
+  <img src="assets/character/workstation.svg" width="100%" alt="Animated scene: Helena works at a laptop marked with a &lt;/&gt; sigil in a violet-lit library at night. Screen light softly reflects on her face as she blinks, steam rises from a crescent-moon mug, a hanging lantern flickers, stars twinkle outside the arched window and a black cat sleeps beside her, twitching an ear.">
 </p>
 
 These are public projects from my personal GitHub. My work at IBM isn't public, so it isn't shown here.

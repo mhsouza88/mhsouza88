@@ -196,48 +196,6 @@ def _border(c: Canvas, w, h):
         c.rect(x, y, 3, 3, "gold"); c.px(x + 1, y + 1, "gold3")
 
 
-# ------------------------------------------------------------------ workstation
-def workstation():
-    c = Canvas(200, 84, 4, title="Helena at her enchanted workstation",
-               desc="Helena, seen from behind, works at a desk under a floating crystal screen of code, with an "
-                    "orb lamp, a candle, a plant and a stack of books.")
-    c.css += [FLICKER, GLOW, FLOAT, TW]
-    c.frame(0, 0, 200, 84, fill="navy")
-    sky(c, 4, 4, 192, 76)
-    bookshelf(c, 150, 10, 40, rows=4, gap=15)
-    vine(c, 154, 4, 26)
-    # floating crystal screen
-    c.rect(58, 10, 84, 44, "gold2"); c.rect(59, 11, 82, 42, "#0B1A2E")
-    c.rect(58, 10, 84, 1, "gold"); c.rect(58, 10, 1, 44, "gold")
-    lines = [(4, 18, "teal"), (8, 30, "lav"), (8, 24, "gold"), (12, 20, "teal3"), (8, 34, "lav2"),
-             (4, 10, "teal"), (4, 26, "lav"), (8, 16, "gold"), (8, 30, "teal3")]
-    for i, (ind, ln, col) in enumerate(lines):
-        c.rect(63 + ind, 15 + i * 4, ln, 2, col)
-    c.begin("gl"); c.rect(63 + 8 + 30 + 2, 15 + 8 * 4, 2, 2, "white"); c.end()  # cursor
-    c.diamond(100, 58, 2, "teal2"); c.begin("gl"); c.diamond(100, 58, 1, "teal3"); c.end()
-    runes(c, [(48, 30, "{", "teal3") if False else (48, 30, "+", "teal3"), (146, 40, "<", "lav"), (52, 48, "/", "gold3")])
-    # desk
-    c.rect(30, 62, 140, 4, "#5A4030"); c.rect(30, 66, 140, 2, "#3B2A20")
-    c.rect(36, 68, 4, 12, "#3B2A20"); c.rect(160, 68, 4, 12, "#3B2A20")
-    # books, plant, lamp, candle on the desk
-    for i, col in enumerate(("#6B2333", "#2A6F75", "#4B3F72")):
-        c.rect(36 + i, 58 - i * 3, 18 - i * 2, 3, col); c.rect(36 + i, 58 - i * 3, 18 - i * 2, 1, "#BFAF8A")
-    c.rect(152, 54, 8, 8, "#8A5E4A"); c.rect(152, 54, 8, 1, "#B97D6C")
-    for x, y in ((150, 50), (154, 47), (158, 50), (156, 44), (151, 46), (160, 46)):
-        c.rect(x, y, 3, 3, "#4F8A63"); c.px(x + 1, y + 2, "#2F5E4A")
-    orb_lamp(c, 140, 62)
-    candle(c, 60, 56)
-    # Helena from behind, seated
-    b, _, _ = C.body("back", "seated")
-    crop = b.rows()[:46]
-    put(c, 78, 30, crop)
-    book = Grid(44, 80); C.grimoire_open(book, 0, 0)
-    c.begin("bob"); put(c, 120, 44, book.rows()[:8]); c.end()
-    c.rect(84, 76, 32, 4, "#3B2A20")  # chair
-    c.rect(4, 80, 192, 0, "navy")
-    return c
-
-
 # ------------------------------------------------------------------ character sheet
 def character_sheet():
     c = Canvas(270, 160, 4, title="Character sheet: Helena, the Code Mage",
@@ -305,4 +263,245 @@ def character_sheet():
     c.text(200, 112, "LOCKED", "lav")
     for i, t in enumerate(("WAVY HAIR", "DARK BROWN", "BROWN EYES", "NO HAT")):
         c.text(200, 121 + i * 9, t, "parch2")
+    return c
+
+
+# ------------------------------------------------------------------ workstation (animated, 2x density)
+WS_CSS = (
+    # screen light on her face: a slow, soft pulse
+    "@keyframes sg{0%,100%{opacity:.16}40%{opacity:.30}70%{opacity:.22}}.sg{animation:sg 4.5s ease-in-out infinite}"
+    # coffee steam: three wisps rising and fading
+    "@keyframes st{0%{transform:translateY(0);opacity:0}20%{opacity:.85}100%{transform:translateY(-14px);opacity:0}}"
+    ".st{animation:st 3.6s steps(7) infinite}.s2{animation-delay:-1.2s}.s3{animation-delay:-2.4s}"
+    # lantern: irregular, gentle flicker
+    "@keyframes lf{0%,100%{opacity:1}18%{opacity:.82}22%{opacity:.95}47%{opacity:.88}63%{opacity:1}81%{opacity:.78}86%{opacity:.93}}"
+    ".lf{animation:lf 2.3s steps(1) infinite}"
+    "@keyframes fa{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes fb{0%,49%{opacity:0}50%,100%{opacity:1}}"
+    ".fa{animation:fa .9s steps(1) infinite}.fb{opacity:0;animation:fb .9s steps(1) infinite}"
+    # stars
+    "@keyframes sw{0%,100%{opacity:.25}50%{opacity:1}}.sw{animation:sw 3.2s steps(3) infinite}"
+    ".w1{animation-delay:-.8s}.w2{animation-delay:-1.6s}.w3{animation-delay:-2.4s}"
+    # cat: slow breathing, an ear twitch now and then, tail tip
+    "@keyframes cb{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}.cb{animation:cb 3.8s steps(1) infinite}"
+    "@keyframes ea{0%,88%{opacity:1}89%,92%{opacity:0}93%,100%{opacity:1}}"
+    "@keyframes eb{0%,88%{opacity:0}89%,92%{opacity:1}93%,100%{opacity:0}}"
+    ".ea{animation:ea 6.5s steps(1) infinite}.eb{opacity:0;animation:eb 6.5s steps(1) infinite}"
+    "@keyframes ta{0%,60%{opacity:1}61%,80%{opacity:0}81%,100%{opacity:1}}"
+    "@keyframes tb{0%,60%{opacity:0}61%,80%{opacity:1}81%,100%{opacity:0}}"
+    ".ta{animation:ta 5s steps(1) infinite}.tb{opacity:0;animation:tb 5s steps(1) infinite}"
+    # holographic code panels drift
+    "@keyframes hp{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}.hp{animation:hp 5s steps(3) infinite}"
+    "@keyframes lg{0%,100%{opacity:.7}50%{opacity:1}}.lg{animation:lg 3s ease-in-out infinite}"
+)
+
+
+def _disc(c: Canvas, cx, cy, r, col):
+    g = Grid(int(r * 2) + 2, int(r * 2) + 2)
+    g.ellipse(r + 1, r + 1, r, r, "#")
+    c.sprite(int(cx - r - 1), int(cy - r - 1), g.rows(), {"#": col})
+
+
+def _shelf2(c: Canvas, x0, y0, w, rows, gap):
+    spines = ["#4B3F72", "#2A6F75", "#8A6D2B", "#6B2333", "#BFAF8A", "#292044", "#7E5BAA", "#3B2A20", "#5A3E78"]
+    c.rect(x0 - 4, y0 - 4, w + 8, rows * gap + 6, "#24191A")
+    for r in range(rows):
+        sy = y0 + r * gap
+        c.rect(x0, sy, w, gap - 5, "#100C17")
+        c.rect(x0, sy, w, 2, "#7A55A6"); c.rect(x0, sy + 2, w, 1, "#4A3470")   # violet shelf light
+        x, k = x0 + 2, r * 5
+        while x < x0 + w - 4:
+            bw = 4 + (k * 5) % 5
+            bh = gap - 10 - (k * 7) % 7
+            if x + bw > x0 + w - 2:
+                break
+            col = spines[(k * 3 + r) % len(spines)]
+            c.rect(x, sy + gap - 5 - bh, bw, bh, col)
+            c.rect(x, sy + gap - 5 - bh, 1, bh, "#00000000" if False else col)
+            c.rect(x + bw - 1, sy + gap - 5 - bh, 1, bh, "#15111F")
+            if bw >= 6:
+                c.rect(x + 2, sy + gap - 5 - bh + 3, bw - 4, 1, "#D4B477")
+                c.rect(x + 2, sy + gap - 9, bw - 4, 1, "#D4B477")
+            x += bw + (2 if k % 5 == 4 else 0)
+            k += 1
+        c.rect(x0 - 4, sy + gap - 5, w + 8, 3, "#6A4A34"); c.rect(x0 - 4, sy + gap - 2, w + 8, 2, "#3B2A20")
+
+
+def _vine2(c: Canvas, x0, y0, length, flip=1):
+    for i in range(length):
+        x = x0 + flip * round(2 * __import__("math").sin(i / 6))
+        c.rect(x, y0 + i, 1, 1, "#2F5E4A")
+        if i % 6 == 0:
+            side = 1 if (i // 6) % 2 else -1
+            lx = x + (2 if side > 0 else -6)
+            c.rect(lx, y0 + i - 1, 4, 3, "#4F8A63"); c.rect(lx + (3 if side > 0 else 0), y0 + i, 1, 1, "#7FB27A")
+            c.rect(lx + 1, y0 + i + 1, 2, 1, "#2F5E4A")
+
+
+def workstation():
+    W2, H2 = 384, 214
+    c = Canvas(W2, H2, 2, title="Helena at her enchanted workstation",
+               desc="Animated pixel-art scene: Helena, the Code Mage, works at a laptop marked with a </> sigil in a "
+                    "violet-lit library at night. Light from the screen softly reflects on her face, she blinks, steam "
+                    "rises from a crescent-moon coffee mug, the lantern beside her flickers, stars twinkle outside the "
+                    "arched window and a black cat sleeps on the desk, breathing and twitching an ear.")
+    c.css += [BLINK, WS_CSS]
+    # wall with a soft vertical gradient
+    for i, col in enumerate(("#120F22", "#16122A", "#1A1532", "#1E1838")):
+        c.rect(0, i * 45, W2, H2 - i * 45, col)
+    # warm lantern light on the wall (flickers with the flame)
+    c.begin("lf")
+    for r, col in ((46, "#241B30"), (34, "#2E2132"), (22, "#3D2A33")):
+        _disc(c, 52, 78, r, col)
+    c.end()
+    # bookshelf
+    _shelf2(c, 92, 14, 150, 5, 28)
+    # arched window with night sky, moon, stars and a distant castle
+    wx, wy, ww, wh = 262, 14, 96, 124
+    win = Grid(ww, wh)
+    win.rect(0, 30, ww - 1, wh - 1, "A"); win.ellipse(ww / 2, 32, ww / 2, 32, "A", where=lambda x, y: y < 32)
+    win.rect(5, 32, ww - 6, wh - 6, "R"); win.ellipse(ww / 2, 33, ww / 2 - 5, 28, "R", where=lambda x, y: y < 33)
+    sky = Grid(ww, wh)
+    for y in range(wh):
+        for x in range(ww):
+            if win.get(x, y) == "R":
+                sky.set(x, y, "n" if y < 50 else ("N" if y < 85 else "v"))
+    c.sprite(wx, wy, win.rows(), {"A": "#3B2A20"})
+    c.sprite(wx, wy, sky.rows(), {"n": "#151A44", "N": "#1F2358", "v": "#2B2463"})
+    _disc(c, wx + 66, wy + 30, 9, "#E9D9F5"); _disc(c, wx + 71, wy + 26, 8, "#151A44")   # crescent moon
+    # castle silhouette with lit windows
+    sil = [(0, 100), (14, 96), (22, 88), (26, 70), (30, 88), (40, 92), (46, 80), (52, 92), (62, 86), (66, 66), (70, 86),
+           (80, 94), (ww, 98), (ww, wh), (0, wh)]
+    sg = Grid(ww, wh); sg.poly(sil, "#")
+    sg2 = Grid(ww, wh)
+    for y in range(wh):
+        for x in range(ww):
+            if sg.get(x, y) == "#" and win.get(x, y) == "R":
+                sg2.set(x, y, "#")
+    c.sprite(wx, wy, sg2.rows(), {"#": "#0E0B1C"})
+    for (x, y) in ((26, 80), (45, 88), (66, 76), (67, 82), (18, 100), (82, 102), (55, 96)):
+        c.rect(wx + x, wy + y, 1, 2, "#F3C969")
+    # window mullions
+    c.rect(wx + ww // 2 - 1, wy + 6, 3, wh - 10, "#3B2A20"); c.rect(wx + 5, wy + 62, ww - 10, 3, "#3B2A20")
+    # stars, in four twinkle groups
+    stars = [(14, 40), (30, 22), (44, 12), (54, 34), (82, 48), (20, 56), (38, 50), (60, 54), (76, 14), (88, 70), (12, 74), (70, 40)]
+    for gi in range(4):
+        c.begin("sw" + (f" w{gi}" if gi else ""))
+        for j, (x, y) in enumerate(stars):
+            if j % 4 == gi:
+                c.rect(wx + x, wy + y, 1, 1, "#F7F3FB")
+                if j % 3 == 0:
+                    c.rect(wx + x - 1, wy + y, 3, 1, "#AA8DCC"); c.rect(wx + x, wy + y - 1, 1, 3, "#AA8DCC")
+                    c.rect(wx + x, wy + y, 1, 1, "#F7F3FB")
+        c.end()
+    # vines
+    _vine2(c, 8, 0, 70); _vine2(c, 30, 0, 44, -1); _vine2(c, 368, 0, 120, -1); _vine2(c, 252, 0, 40)
+    # hanging lantern
+    c.rect(51, 0, 2, 52, "#3B2A20")
+    lan = [
+        "    oooo    ",
+        "   oggggo   ",
+        "  oddddddo  ",
+        " oooooooooo ",
+        " odyyyyyydo ",
+        " odyyyyyydo ",
+        " odyyYYyydo ",
+        " odyyYYyydo ",
+        " odyyyyyydo ",
+        " odyyyyyydo ",
+        " oooooooooo ",
+        "  oddddddo  ",
+        "   oooooo   ",
+    ]
+    key = {"o": "#15111F", "g": "#D4B477", "d": "#9C7F45", "y": "#F3C969", "Y": "#FFF1C1"}
+    big = ["".join(ch * 2 for ch in r) for r in lan for _ in (0, 1)]
+    c.sprite(40, 52, big, key)
+    c.begin("fa"); c.rect(50, 64, 3, 6, "#FFF8E0"); c.end()
+    c.begin("fb"); c.rect(52, 66, 3, 5, "#FFF8E0"); c.end()
+    # holographic code panels near the window
+    for (hx, hy, n, d) in ((292, 70, 4, ""), (232, 48, 3, " d2")):
+        c.begin("hp" + d)
+        c.rect(hx, hy, 44, 26, "#1C4A55"); c.rect(hx, hy, 44, 1, "#ADE3DE"); c.rect(hx, hy + 25, 44, 1, "#3F7F7B")
+        for i in range(n):
+            c.rect(hx + 4 + (i % 2) * 4, hy + 5 + i * 5, 20 + (i * 7) % 14, 2, "#69B6B1" if i % 2 else "#ADE3DE")
+        c.end()
+    # chair back
+    ch = Grid(84, 110); ch.ellipse(42, 30, 40, 30, "#", where=lambda x, y: y < 30); ch.rect(2, 30, 81, 109, "#")
+    c.sprite(118, 84, ch.rows(), {"#": "#3A3550"})
+    ch2 = Grid(84, 110); ch2.ellipse(42, 30, 36, 26, "#", where=lambda x, y: y < 30); ch2.rect(6, 30, 77, 109, "#")
+    c.sprite(118, 84, ch2.rows(), {"#": "#4A4562"})
+    # Helena (HD portrait grid, same density as the scene)
+    b, eo, ec = C.portrait_hd()
+    rows = b.rows()[:112]
+    hx, hy = 112, 74
+    put(c, hx, hy, rows)
+    c.begin("eo"); put(c, hx, hy, eo.rows()[:112]); c.end()
+    c.begin("ec"); put(c, hx, hy, ec.rows()[:112]); c.end()
+    # screen light reflecting on her face (right side, toward the laptop)
+    glow = []
+    for y, r in enumerate(rows):
+        glow.append("".join("#" if ch_ in "sSxzbm" and x >= 44 else " " for x, ch_ in enumerate(r)))
+    c.begin("sg"); c.sprite(hx, hy, glow, {"#": "#C8D8FF"}); c.end()
+    # desk
+    c.rect(0, 182, W2, 6, "#6A4A34"); c.rect(0, 182, W2, 1, "#8A6448"); c.rect(0, 188, W2, 52, "#3B2A20")
+    for x in range(0, W2, 24):
+        c.rect(x, 192, 14, 1, "#4A3528")
+    # laptop: lid seen from behind, glowing sigil
+    c.rect(226, 120, 92, 60, "#2A2048"); c.rect(228, 122, 88, 56, "#3E2B5E")
+    c.rect(226, 120, 92, 1, "#AA8DCC"); c.rect(226, 120, 1, 60, "#8467AE")
+    c.begin("lg")
+    c.text(272 - text_width("</>", 2) // 2, 143, "</>", "#C9B3EC", scale=2)
+    c.end()
+    c.rect(214, 178, 116, 5, "#4A3C66"); c.rect(214, 178, 116, 1, "#8467AE")
+    # her hand on the keyboard, sleeve leading in
+    c.rect(200, 170, 18, 10, "#624589"); c.rect(200, 170, 18, 1, "#D4B477")
+    c.rect(216, 174, 8, 5, "#F1C6A8"); c.rect(216, 178, 8, 1, "#DCA386")
+    # books on the desk
+    for i, (col, w) in enumerate((("#6B2333", 40), ("#292044", 36), ("#2A6F75", 32))):
+        c.rect(334 + i * 2, 176 - i * 5, w, 5, col); c.rect(334 + i * 2, 176 - i * 5, w, 1, "#C5B596")
+    # coffee mug with a crescent, steam
+    c.rect(4, 172, 44, 10, "#4B3F72"); c.rect(4, 172, 44, 1, "#8467AE")   # book under the mug
+    c.rect(12, 150, 22, 22, "#624589"); c.rect(12, 150, 22, 2, "#8467AE"); c.rect(14, 152, 18, 2, "#3A2117")
+    c.rect(34, 155, 5, 2, "#624589"); c.rect(38, 157, 2, 8, "#624589"); c.rect(34, 165, 5, 2, "#624589")
+    _disc(c, 23, 161, 5, "#D4B477"); _disc(c, 25, 159.5, 4.5, "#624589")
+    for i, (sx, d) in enumerate(((18, ""), (23, " s2"), (28, " s3"))):
+        c.begin("st" + d)
+        for k in range(8):
+            c.rect(sx + round(1.5 * __import__("math").sin(k / 1.5 + i)), 146 - k * 2, 1, 2, "#C9BEDF")
+        c.end()
+    # black cat sleeping on the desk
+    cat = Grid(72, 36)
+    cat.ellipse(40, 24, 28, 11, "k")            # curled body
+    cat.ellipse(14, 23, 11, 9.5, "k")           # head resting on the paws
+    cat.ellipse(20, 31, 7, 3, "k")              # paws
+    # rim light along the top of the back and head (violet room light)
+    for x in range(72):
+        for y in range(36):
+            if cat.get(x, y) == "k":
+                cat.set(x, y, "K"); break
+    for x in range(72):
+        for y in range(36):
+            if cat.get(x, y) == "K":
+                if cat.get(x, y + 1) == "k" and x % 3 == 0:
+                    cat.set(x, y + 1, "K")
+                break
+    cat.pts("g", [(8, 23), (9, 24), (10, 24), (11, 23), (16, 23), (17, 24), (18, 24), (19, 23)])   # closed eyes
+    cat.pts("p", [(13, 26), (14, 26)])
+    cat.pts("K", [(17, 31), (20, 31), (23, 31)])  # toe gaps
+    keyc = {"k": "#2A2338", "K": "#6A5C8E", "g": "#E2C47E", "p": "#C98C7A"}
+    c.begin("cb"); c.sprite(54, 148, cat.rows(), keyc); c.end()
+    ears_up = ["  K         K   ", " kK        Kk   ", " kkK      Kkk   ", "kkkk      kkkk  ", "kkkkk    kkkkk  "]
+    ears_tw = ["  K             ", " kK             ", " kkK       KKk  ", "kkkk      kkkkk ", "kkkkk    kkkkk  "]
+    c.begin("ea"); c.sprite(59, 158, ears_up, keyc); c.end()
+    c.begin("eb"); c.sprite(59, 158, ears_tw, keyc); c.end()
+    # tail wrapped in front of the body; the tip lifts now and then
+    tail = Grid(72, 40)
+    for x in range(24, 66):
+        tail.set(x, 34, "k"); tail.set(x, 35, "k")
+        if x % 4 == 0:
+            tail.set(x, 34, "K")
+    c.sprite(54, 148, tail.rows(), keyc)
+    c.begin("ta"); c.sprite(54, 148, ["".ljust(66) + "kk", "".ljust(65) + "kk", "".ljust(64) + "kk"][::-1], keyc) if False else c.sprite(118, 179, ["kk", "kk"], keyc); c.end()
+    c.begin("tb"); c.sprite(118, 175, ["  K", " kk", "kk ", "kk "], keyc); c.end()
+    # frame
+    _border(c, W2, H2)
     return c
