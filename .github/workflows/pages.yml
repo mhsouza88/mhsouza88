@@ -30,7 +30,7 @@ jobs:
       - name: Package the game and its artwork
         run: |
           mkdir -p _site/game _site/assets/hero _site/assets/character
-          cp game/index.html game/style.css game/main.mjs game/engine.mjs game/story.mjs game/progress.mjs game/favicon.png game/social-preview.jpg _site/game/
+          cp game/index.html game/style.css game/main.mjs game/engine.mjs game/story.mjs game/progress.mjs game/favicon.png game/social-preview.jpg game/LICENSE.md _site/game/
           cp -R game/art game/audio _site/game/
           cp assets/hero/helena-quest-banner.png _site/assets/hero/
           cp assets/character/workstation-still.png assets/character/about-portrait.webp _site/assets/character/
