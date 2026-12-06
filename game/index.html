@@ -16,34 +16,37 @@
       <span id="back-label">Go back</span>
     </a>
     <div class="settings">
-      <label for="language" id="language-label">Language</label>
-      <div class="language-control">
-        <svg id="flag-en" class="flag" viewBox="0 0 60 36" width="20" height="12" aria-hidden="true">
+      <div class="language-control" id="language-control" role="group" aria-label="Language">
+        <button class="icon-button" type="button" data-language="en" lang="en" aria-label="English" title="English" aria-pressed="true">
+          <svg viewBox="0 0 60 36" width="20" height="12" aria-hidden="true">
           <rect width="60" height="36" fill="#183568"/>
           <path d="m0 0 60 36M60 0 0 36" stroke="#fff" stroke-width="8"/>
           <path d="m0 0 60 36M60 0 0 36" stroke="#bd243b" stroke-width="3"/>
           <path d="M30 0v36M0 18h60" stroke="#fff" stroke-width="12"/>
           <path d="M30 0v36M0 18h60" stroke="#bd243b" stroke-width="7"/>
         </svg>
-        <svg id="flag-pt" class="flag flag-pt" viewBox="0 0 60 36" width="20" height="12" aria-hidden="true">
+        </button>
+        <button class="icon-button" type="button" data-language="pt" lang="pt-BR" aria-label="Português" title="Português" aria-pressed="false">
+          <svg viewBox="0 0 60 36" width="20" height="12" aria-hidden="true">
           <rect width="60" height="36" fill="#229451"/>
           <path d="M4 18 30 3 56 18 30 33Z" fill="#ffdf4c"/>
           <circle cx="30" cy="18" r="9" fill="#254e9b"/>
           <path d="M22 16q8 0 16 5" stroke="#fff" stroke-width="2" fill="none"/>
         </svg>
-        <select id="language">
-          <option value="en" lang="en">English</option>
-          <option value="pt" lang="pt-BR">Português</option>
-        </select>
+        </button>
       </div>
-      <button id="sound" class="sound-button" type="button" aria-pressed="false" aria-label="Ambient music" title="Play ambient music">
+      <button id="sound" class="icon-button sound-button" type="button" aria-pressed="false" aria-label="Ambient music" title="Play ambient music">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M3 9v6h4l5 4V5L7 9H3Z"/>
           <path class="sound-waves" d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>
           <path class="sound-muted" d="m16 10 5 5m0-5-5 5"/>
         </svg>
       </button>
-      <button id="restart" type="button">Restart</button>
+      <button id="restart" class="icon-button" type="button" aria-label="Restart" title="Restart">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 4v6h-6m5.4 0a8 8 0 1 0 .5 4"/>
+        </svg>
+      </button>
     </div>
   </header>
   <audio id="ambience" loop preload="none" src="./audio/the-unwritten-archive.mp3"></audio>

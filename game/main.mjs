@@ -16,7 +16,7 @@ let audioFailed = false;
 let state = newGame();
 const requestedLanguage = new URLSearchParams(location.search).get('lang');
 let language = requestedLanguage === 'pt' || (!requestedLanguage && navigator.language.startsWith('pt')) ? 'pt' : 'en';
-$('language').value = language;
+const languageButtons = document.querySelectorAll('[data-language]');
 
 function listText(element, values, tag) {
   element.replaceChildren(...values.map(value => {
@@ -54,9 +54,13 @@ function render(focus = false) {
   const [locationName, heading, paragraphs] = copy.scenes[state.scene];
   const previousChoice = document.activeElement?.dataset.choice;
   document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
-  $('language-label').textContent = copy.language;
+  $('language-control').setAttribute('aria-label', copy.language);
+  for (const button of languageButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.language === language));
+  }
   $('back-label').textContent = copy.back;
-  $('restart').textContent = copy.restart;
+  $('restart').setAttribute('aria-label', copy.restart);
+  $('restart').title = copy.restart;
   renderAudio();
   $('journal-title').textContent = copy.journal;
   $('scene-art').src = `../assets/${art[state.scene] ?? defaultArt}`;
@@ -91,10 +95,12 @@ function render(focus = false) {
   else if (previousChoice) (buttons.find(button => button.dataset.choice === previousChoice) ?? buttons[0])?.focus();
 }
 
-$('language').addEventListener('change', event => {
-  language = event.target.value;
-  render();
-});
+for (const button of languageButtons) {
+  button.addEventListener('click', () => {
+    language = button.dataset.language;
+    render();
+  });
+}
 $('restart').addEventListener('click', () => {
   state = newGame();
   $('journal').parentElement.open = false;

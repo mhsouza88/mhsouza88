@@ -22,8 +22,9 @@ body {
   gap: .65rem;
 }
 .toolbar { justify-content: space-between; padding: 1rem 0; }
+.settings { gap: .5rem; min-width: 0; }
 a { color: var(--gold); text-underline-offset: .22em; }
-button, select, .back-button {
+button, .back-button {
   font: inherit;
   color: inherit;
   border: 1px solid var(--edge);
@@ -40,19 +41,23 @@ button { cursor: pointer; }
   color: var(--gold);
   text-decoration: none;
 }
-.language-control { position: relative; }
-.flag {
-  position: absolute;
-  top: 50%;
-  left: .65rem;
-  transform: translateY(-50%);
-  pointer-events: none;
-  border-radius: 2px;
+.language-control {
+  display: inline-flex;
+  gap: .3rem;
 }
-.flag-pt, :root:lang(pt-BR) #flag-en { display: none; }
-:root:lang(pt-BR) .flag-pt { display: block; }
-#language { padding-left: 2.25rem; }
-.sound-button { display: inline-grid; place-items: center; min-width: 2.75rem; }
+.language-control svg { border-radius: 2px; }
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.75rem;
+  min-height: 2.75rem;
+  padding: .375rem;
+}
+@media (max-width: 28rem) {
+  .toolbar { column-gap: .5rem; }
+  .settings { gap: .35rem; }
+}
 .sound-waves, .sound-button[aria-pressed="true"] .sound-muted { display: none; }
 .sound-button[aria-pressed="true"] .sound-waves { display: block; }
 button:hover, .back-button:hover { background: #443058; border-color: var(--gold); }
