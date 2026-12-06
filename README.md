@@ -42,9 +42,9 @@
   <img src="assets/character/about-portrait.webp" width="610" alt="Helena casts a glowing code sigil above an open grimoire.">
 </p>
 
-I build full-stack web applications at IBM Brasil, with banking experience and work through the IBM Impact Accelerator. My work on international projects includes internationalization, API integration, and automated testing.
+I’m a full-stack software developer at IBM Brasil. I build web applications with React, Angular, and TypeScript, connect them to REST APIs, and use automated tests to check that key features work as expected. My experience includes banking and international projects through the IBM Impact Accelerator, where I’ve worked on applications that support multiple languages.
 
-My background in International Relations informs how I think about users, languages, and the contexts in which software is used. I’m currently exploring agentic AI and cloud platforms.
+My experience across different fields gives me a multidisciplinary perspective on software development. I’m currently exploring how to build AI agents and run applications on cloud platforms.
 
 **Languages** · Portuguese (native) · English (advanced)
 
@@ -67,7 +67,7 @@ My background in International Relations informs how I think about users, langua
   <tbody>
     <tr><td>Frontend</td><td>React, Angular, TypeScript, JavaScript, HTML, CSS</td></tr>
     <tr><td>Backend and data</td><td>Node.js, Django, Python, REST APIs, PostgreSQL</td></tr>
-    <tr><td>Testing and quality</td><td>Vitest, React Testing Library, ServiceNow ATF</td></tr>
+    <tr><td>Testing and quality</td><td>Vitest, React Testing Library</td></tr>
     <tr><td>Collaboration and internationalization</td><td>Git, GitHub, i18n</td></tr>
     <tr><td>Current studies</td><td>Agentic AI and cloud platforms</td></tr>
   </tbody>
@@ -137,7 +137,7 @@ Illustrated seals for the credentials listed below.
   <img src="assets/ui/journey-map.webp" width="100%" alt="Illustrated journey map in English. The milestones are listed below.">
 </p>
 
-- **Education.** International Relations (UFRRJ), Japanese and Portuguese Language Studies (Cruzeiro do Sul), Software Engineering (Cruzeiro do Sul, completed in 2026), and an MBA in Software Engineering (UTFPR, completed in 2025).
+- **Education.** International Relations (UFRRJ), Japanese and Portuguese Language Studies (Cruzeiro do Sul), Software Engineering (Cruzeiro do Sul), and an MBA in Software Engineering (UTFPR).
 - **Early experience.** UNDP / UN in Brasília, Ada Tech ambassador, and English-to-Portuguese translation for the *Clea* game series.
 - **KPMG Brasil.** Technical Assistant I, II & III, working with ServiceNow QA, ATF, and CMDB.
 - **IBM Brasil.** Fullstack Software Developer, with banking experience and work through the IBM Impact Accelerator.
