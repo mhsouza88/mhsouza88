@@ -13,11 +13,11 @@
 </h1>
 
 <p align="center">
-  <b>Maria Helena Souza</b><br>Fullstack Software Developer at IBM Brasil · Software Engineer
-</p>
-
-<p align="center">
-  <a href="README.pt-BR.md">Leia em português</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/byline-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/byline-light.png">
+    <img src="assets/ui/byline-light.png" width="522" alt="Maria Helena Souza — Fullstack Software Developer at IBM Brasil · Software Engineer">
+  </picture>
 </p>
 
 <p align="center">
@@ -31,10 +31,6 @@
 </p>
 
 <p align="center">
-  <a href="#about">About Me</a> · <a href="#skills">Skill Tree</a> · <a href="#quests">Quest Log</a> · <a href="#certifications">Certifications</a> · <a href="#journey">My Journey</a> · <a href="#contact">Contact</a> · <a href="#play">The Lost Commit — in development</a>
-</p>
-
-<p align="center">
   <img src="assets/ui/divider.png" width="85%" alt="">
 </p>
 
@@ -43,7 +39,7 @@
 ## About Me
 
 <p align="center">
-  <img src="assets/character/about-portrait.webp" width="360" alt="Helena with her violet mantle and crescent clasp, beside a sleeping black cat.">
+  <img src="assets/character/about-portrait.webp" width="610" alt="Helena casts a glowing code sigil above an open grimoire.">
 </p>
 
 I build full-stack web applications at IBM Brasil, with banking experience and work through the IBM Impact Accelerator. My work on international projects includes internationalization, API integration, and automated testing.
@@ -81,10 +77,11 @@ My background in International Relations informs how I think about users, langua
 ## Quest Log
 
 <p align="center">
-  <img src="assets/character/workstation.webp" width="100%" alt="Helena works at a laptop next to a crescent-moon mug and a sleeping cat.">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/character/workstation.gif">
+    <img src="assets/character/workstation-still.png" width="100%" alt="Helena works at a laptop next to a crescent-moon mug and a sleeping cat.">
+  </picture>
 </p>
-
-[Open the animated workstation scene (looping GIF)](assets/character/workstation.gif)
 
 **New Quests Coming Soon**
 
@@ -97,15 +94,29 @@ My background in International Relations informs how I think about users, langua
 ## Certifications
 
 <p align="center">
-  <img src="assets/seals/azure-fundamentals.webp" width="92" alt=""> <img src="assets/seals/oracle-data-platform.webp" width="92" alt="">
+  <img src="assets/seals/azure-fundamentals.png" width="92" alt="">
+  <img src="assets/seals/oci-foundations.png" width="92" alt="">
+  <img src="assets/seals/oracle-data-platform.png" width="92" alt="">
+  <img src="assets/seals/agentic-ai-foundations.png" width="92" alt="">
 </p>
 
-Illustrated seals for the Codex.
+Illustrated seals for the credentials listed below.
 
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - Oracle Cloud Infrastructure 2025 Certified Foundations Associate
 - Oracle Data Platform 2025 Certified Foundations Associate
 - Oracle Agentic AI Foundations Associate
+
+**Learning topics** · OCI AI, Gemini agent development and deployment, watsonx, OpenAI fundamentals, and ChatGPT.
+
+<p align="center">
+  <img src="assets/seals/oci-ai-foundations.png" width="92" alt="">
+  <img src="assets/seals/gemini-agent-development.png" width="92" alt="">
+  <img src="assets/seals/gemini-deployment.png" width="92" alt="">
+  <img src="assets/seals/watsonx-technical-essentials.png" width="92" alt="">
+  <img src="assets/seals/openai-foundational-knowledge.png" width="92" alt="">
+  <img src="assets/seals/chatgpt-solutions-practitioner.png" width="92" alt="">
+</p>
 
 **Next quest** · Claude Certified Associate – Foundations (planned for 2027).
 
@@ -135,7 +146,9 @@ Illustrated seals for the Codex.
 
 ## Contact
 
-Get in touch on [LinkedIn](https://www.linkedin.com/in/mhsouza88/).
+<p align="center">
+  <a href="https://www.linkedin.com/in/mhsouza88/"><img src="assets/ui/nav-linkedin.png" width="220" alt="Connect with Maria Helena Souza on LinkedIn"></a>
+</p>
 
 <p align="center">
   <img src="assets/ui/divider.png" width="85%" alt="">
@@ -152,7 +165,9 @@ A browser adventure in development.
 </p>
 
 <p align="center">
+  <img src="assets/ui/divider.png" width="85%" alt="">
+</p>
+
+<p align="center">
   <a href="#top"><img src="assets/ui/back-to-top.png" width="220" alt="Back to top"></a>
-  <br>
-  <a href="#top">Back to top</a>
 </p>
