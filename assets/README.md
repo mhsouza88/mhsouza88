@@ -6,7 +6,7 @@ Sources include the handover archive, owner-supplied replacements, and the new L
 | --- | --- | ---: | ---: | --- |
 | `character/about-portrait.webp` | Owner-supplied About illustration, with localized hand correction | 1220 × 591 | 139,746 | About Me illustration |
 | `character/workstation.gif` | `character/helena-code-mage-github-watermark.gif` | 800 × 450 | 8,199,870 | Looping animation |
-| `hero/hero-banner.png` | Owner-approved replacement banner | 1280 × 391 | 905,808 | Title illustration |
+| `hero/helena-quest-banner.png` | Owner-approved replacement banner | 1280 × 391 | 905,808 | Title illustration |
 | `skills/skill-tree.webp` | `skills/skill-tree.png` | 1280 × 640 | 266,176 | Illustrated skills |
 | `ui/back-to-top.png` | `ui/back-to-top.png` | 560 × 230 | 162,226 | Top navigation button |
 | `ui/divider.png` | `ui/divider-source.png` | 1150 × 80 | 46,077 | Central code-symbol ornament only |
