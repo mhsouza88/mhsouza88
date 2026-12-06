@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  Desenvolvo aplicações web de ponta a ponta. Cheguei à tecnologia vinda de Relações Internacionais,<br>
+  Desenvolvo aplicações web de ponta a ponta. Cheguei à tecnologia vinda de Relações Internacionais,
   por isso me importo com quem usa o que eu construo, e em qual idioma.
 </p>
 
@@ -26,18 +26,15 @@
 
 ## Ficha da personagem
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="top">
-      <img src="assets/character/portrait.svg" width="224" alt="Retrato em pixel art de Helena: cabelo castanho-escuro na altura dos ombros, repartido ao meio, olhos castanhos, sorriso tranquilo, manto azul-meia-noite com detalhes dourados e um pingente de cristal verde-azulado.">
-    </td>
-    <td valign="top">
+<p align="center">
+  <img src="assets/character/portrait.svg" width="224" alt="Retrato em pixel art de Helena: cabelo castanho-escuro na altura dos ombros, repartido ao meio, olhos castanhos, sorriso tranquilo, manto azul-meia-noite com detalhes dourados e um pingente de cristal verde-azulado.">
+</p>
 
 Sou **Application Developer na IBM**, no Rio de Janeiro. Trabalho em todas as camadas da aplicação, de interfaces em React e Angular a serviços em Node.js e Django, com TypeScript conectando boa parte disso.
 
 Antes da tecnologia, estudei **Relações Internacionais**, e uso isso até hoje: penso nas pessoas do outro lado da tela, no contexto em que trabalham e no idioma em que leem. Agora estou me aprofundando em **IA agêntica e plataformas de nuvem**, com certificações do Google, da Oracle e da Microsoft pelo caminho.
 
-| | |
+| Atributo | Detalhe |
 |---|---|
 | **Classe** | Engenheira de Software |
 | **Guilda** | IBM · Application Developer |
@@ -46,9 +43,6 @@ Antes da tecnologia, estudei **Relações Internacionais**, e uso isso até hoje
 | **Missão atual** | IA agêntica e nuvem |
 | **Idiomas** | Português (nativo) · Inglês · Japonês (nível N5) |
 
-</td>
-  </tr>
-</table>
 
 <p align="center"><img src="assets/ui/divider-2.svg" width="100%" alt=""></p>
 

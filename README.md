@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  I build web applications across the stack, and I came to software from International Relations,<br>
+  I build web applications across the stack, and I came to software from International Relations,
   so I care about who uses what I build, and in which language.
 </p>
 
@@ -39,18 +39,15 @@
 
 ## Character sheet
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="top">
-      <img src="assets/character/portrait.svg" width="224" alt="Pixel portrait of Helena: shoulder-length dark-brown hair with a centre part, brown eyes, a calm smile, a midnight-blue robe with gold trim and a teal crystal pendant.">
-    </td>
-    <td valign="top">
+<p align="center">
+  <img src="assets/character/portrait.svg" width="224" alt="Pixel portrait of Helena: shoulder-length dark-brown hair with a centre part, brown eyes, a calm smile, a midnight-blue robe with gold trim and a teal crystal pendant.">
+</p>
 
 I'm an **Application Developer at IBM**, based in Rio de Janeiro. I work across the stack, from interfaces in React and Angular to services in Node.js and Django, with TypeScript holding most of it together.
 
 Before software I studied **International Relations**, and I still use it: thinking about the people on the other side of the screen, the context they work in, and the language they read. Right now I'm going deeper into **agentic AI and cloud platforms**, with certifications from Google, Oracle and Microsoft along the way.
 
-| | |
+| Attribute | Detail |
 |---|---|
 | **Class** | Software Engineer |
 | **Guild** | IBM · Application Developer |
@@ -59,9 +56,6 @@ Before software I studied **International Relations**, and I still use it: think
 | **Current quest** | Agentic AI and cloud |
 | **Languages** | Portuguese (native) · English · Japanese (N5 level) |
 
-</td>
-  </tr>
-</table>
 
 <p align="center"><img src="assets/ui/divider-2.svg" width="100%" alt=""></p>
 
