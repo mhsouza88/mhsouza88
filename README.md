@@ -54,7 +54,7 @@ Before software I studied **International Relations**, and I still use it: think
 | **Specialisation** | Full-stack web development |
 | **Focus** | User-centred applications |
 | **Current quest** | Agentic AI and cloud |
-| **Languages** | Portuguese (native) · English · Japanese (N5 level) |
+| **Languages** | Portuguese (native) · English (advanced) · Academic studies in Japanese |
 
 
 <p align="center"><img src="assets/ui/divider-2.svg" width="100%" alt=""></p>
@@ -70,8 +70,8 @@ No percentages or star ratings. **Practised** means used in my work or public pr
 | School | Practised | Certified or studying |
 |---|---|---|
 | **Frontend** | React, Angular, TypeScript, JavaScript, HTML, CSS, Styled Components, Angular Material, Material UI, Bootstrap | Next.js, Tailwind CSS |
-| **Backend** | Node.js, Django, Python, REST APIs, MySQL, SQLite | Java with Spring Boot |
-| **Testing and quality** | Git and GitHub | |
+| **Backend** | Node.js, Django, Python, REST APIs, PostgreSQL, MySQL, SQLite | Java with Spring Boot |
+| **Testing and quality** | Vitest, React Testing Library, ServiceNow ATF, Git and GitHub | |
 | **Cloud and DevOps** | Netlify and Surge deployments | Microsoft Azure (AZ-900), Oracle Cloud Infrastructure, Oracle Data Platform, AWS |
 | **AI and emerging tech** | | Gemini Enterprise agent development and deployment (Google), Oracle agentic AI |
 | **Design and accessibility** | Figma, responsive layouts, Material Design | |
@@ -84,7 +84,7 @@ No percentages or star ratings. **Practised** means used in my work or public pr
   <img src="assets/character/workstation.svg" width="100%" alt="Animated scene: Helena works at a laptop marked with a &lt;/&gt; sigil in a violet-lit library at night. Screen light softly reflects on her face as she blinks, steam rises from a crescent-moon mug, a hanging lantern flickers, stars twinkle outside the arched window and a black cat sleeps beside her, twitching an ear.">
 </p>
 
-These are public projects from my personal GitHub. My work at IBM isn't public, so it isn't shown here.
+These are public projects from my personal GitHub. My professional experience includes international collaboration, internationalization, API integration and automated testing. Confidential client code and internal project details are not included here.
 
 <a href="https://github.com/mhsouza88/paraiso-dos-cupcakes"><img src="assets/quests/paraiso-dos-cupcakes.svg" width="100%" alt="Quest I: Paraíso dos Cupcakes, academic project, 2025"></a>
 
@@ -142,10 +142,10 @@ These are public projects from my personal GitHub. My work at IBM isn't public, 
 
 ### Education
 
-- **Software Engineering**, bachelor's degree, Universidade Cruzeiro do Sul
-- **MBA**, Universidade Tecnológica Federal do Paraná (UTFPR)
+- **Software Engineering**, bachelor's degree, Universidade Cruzeiro do Sul (completed 2026)
+- **MBA in Software Engineering**, Universidade Tecnológica Federal do Paraná (UTFPR), completed 2025
 - **International Relations**, bachelor's degree, Universidade Federal Rural do Rio de Janeiro (UFRRJ)
-- **Japanese Studies**, Universidade Cruzeiro do Sul (N5 level)
+- **Japanese Language Studies**, completed degree
 
 <p align="center"><img src="assets/ui/divider-5.svg" width="100%" alt=""></p>
 
